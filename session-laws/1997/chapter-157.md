@@ -1,0 +1,21 @@
+# 1997 Session Laws, Chapter 157 - Domestic and sexual abuse shelter programs, transfers money from special racing fund
+
+(HB 1262) Appropriation made for grants to domestic and sexual abuse shelter programs.
+
+Appropriation made for grants to domestic and sexual abuse shelter programs.
+
+BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF SOUTH DAKOTA: Section 1. The Commission of Gaming on or about July 30, 1997, shall transfer one hundred twenty-five thousand dollars from the special racing revolving fund and one hundred twenty-five thousand dollars from the South Dakota-bred racing fund to the Department of Social Services for the purpose as provided in section 2 of this Act. Section 2. There is hereby appropriated the sum of two hundred fifty thousand dollars ($250,000) of other fund expenditure authority, or so much thereof as may be necessary, to the Department of Social Services to provide grants to qualifying contractors according to the provisions of § § 25-10-26 to 25-10-33, inclusive. Section 3. The secretary of social services shall approve vouchers and the state auditor shall draw warrants to pay expenditures authorized by this Act. Section 4. Any amounts appropriated in this Act not lawfully expended or obligated by June 30, 1998, shall revert in accordance with § 4-8-21. Signed March 7, 1997. _______________ Session Laws Menu | LRC Menu This page is maintained by the Legislative Research Council
+
+Section 1. The Commission of Gaming on or about July 30, 1997, shall transfer one hundred twenty-five thousand dollars from the special racing revolving fund and one hundred twenty-five thousand dollars from the South Dakota-bred racing fund to the Department of Social Services for the purpose as provided in section 2 of this Act. Section 2. There is hereby appropriated the sum of two hundred fifty thousand dollars ($250,000) of other fund expenditure authority, or so much thereof as may be necessary, to the Department of Social Services to provide grants to qualifying contractors according to the provisions of § § 25-10-26 to 25-10-33, inclusive. Section 3. The secretary of social services shall approve vouchers and the state auditor shall draw warrants to pay expenditures authorized by this Act. Section 4. Any amounts appropriated in this Act not lawfully expended or obligated by June 30, 1998, shall revert in accordance with § 4-8-21. Signed March 7, 1997. _______________ Session Laws Menu | LRC Menu This page is maintained by the Legislative Research Council
+
+Section 2. There is hereby appropriated the sum of two hundred fifty thousand dollars ($250,000) of other fund expenditure authority, or so much thereof as may be necessary, to the Department of Social Services to provide grants to qualifying contractors according to the provisions of § § 25-10-26 to 25-10-33, inclusive. Section 3. The secretary of social services shall approve vouchers and the state auditor shall draw warrants to pay expenditures authorized by this Act. Section 4. Any amounts appropriated in this Act not lawfully expended or obligated by June 30, 1998, shall revert in accordance with § 4-8-21. Signed March 7, 1997. _______________ Session Laws Menu | LRC Menu This page is maintained by the Legislative Research Council
+
+Section 3. The secretary of social services shall approve vouchers and the state auditor shall draw warrants to pay expenditures authorized by this Act. Section 4. Any amounts appropriated in this Act not lawfully expended or obligated by June 30, 1998, shall revert in accordance with § 4-8-21. Signed March 7, 1997. _______________ Session Laws Menu | LRC Menu This page is maintained by the Legislative Research Council
+
+Section 4. Any amounts appropriated in this Act not lawfully expended or obligated by June 30, 1998, shall revert in accordance with § 4-8-21. Signed March 7, 1997. _______________ Session Laws Menu | LRC Menu This page is maintained by the Legislative Research Council
+
+Signed March 7, 1997. _______________ Session Laws Menu | LRC Menu This page is maintained by the Legislative Research Council
+
+Session Laws Menu | LRC Menu This page is maintained by the Legislative Research Council
+
+This page is maintained by the Legislative Research Council
