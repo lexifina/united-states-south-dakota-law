@@ -1,0 +1,23 @@
+# 2002 Session Laws, Chapter 122 - Lien on parent's property when legal counsel appointed for minor.
+
+(HB 1180) Lien on parent's property when legal counsel appointed for minor.
+
+Lien on parent's property when legal counsel appointed for minor.
+
+Section 1. That § 23A-40-11 be amended to read as follows: 23A-40-11. A lien, enforceable as provided by this chapter, upon all the property, both real and personal, of any person, including the parents of a minor child, for whom legal counsel or a public defender has been appointed under the provisions of § 23A-40-6, subdivisions 23A-40-7(2) and (3), or § 26-7A-31 may be filed. The services rendered and expenses incurred are a claim against the person and that person's estate, enforceable according to law in an amount to be determined by a judge of the circuit court or a magistrate judge and paid by the county or municipality chargeable for them. A lien on the parents of a minor child pursuant to this section may not exceed one thousand five hundred dollars plus an amount equal to any taxable court costs . Section 2. That § 26-7A-32 be amended to read as follows: 26-7A-32. There is hereby created a lien, enforceable as provided in chapter 23A-40, upon all the property, both real and personal, of the parents, jointly or severally, of any child involved in proceedings under this chapter or chapter 26-8A, 26-8B, or 26-8C to repay funds paid by the county for a court-appointed attorney for the child's parents or by the county or the state for the child. The county, on behalf of the county or the state, shall have a claim against the parents and their estates, jointly or severally, as provided in chapter 23A-40.
+
+23A-40-11. A lien, enforceable as provided by this chapter, upon all the property, both real and personal, of any person, including the parents of a minor child, for whom legal counsel or a public defender has been appointed under the provisions of § 23A-40-6, subdivisions 23A-40-7(2) and (3), or § 26-7A-31 may be filed. The services rendered and expenses incurred are a claim against the person and that person's estate, enforceable according to law in an amount to be determined by a judge of the circuit court or a magistrate judge and paid by the county or municipality chargeable for them. A lien on the parents of a minor child pursuant to this section may not exceed one thousand five hundred dollars plus an amount equal to any taxable court costs . Section 2. That § 26-7A-32 be amended to read as follows: 26-7A-32. There is hereby created a lien, enforceable as provided in chapter 23A-40, upon all the property, both real and personal, of the parents, jointly or severally, of any child involved in proceedings under this chapter or chapter 26-8A, 26-8B, or 26-8C to repay funds paid by the county for a court-appointed attorney for the child's parents or by the county or the state for the child. The county, on behalf of the county or the state, shall have a claim against the parents and their estates, jointly or severally, as provided in chapter 23A-40.
+
+Section 2. That § 26-7A-32 be amended to read as follows: 26-7A-32. There is hereby created a lien, enforceable as provided in chapter 23A-40, upon all the property, both real and personal, of the parents, jointly or severally, of any child involved in proceedings under this chapter or chapter 26-8A, 26-8B, or 26-8C to repay funds paid by the county for a court-appointed attorney for the child's parents or by the county or the state for the child. The county, on behalf of the county or the state, shall have a claim against the parents and their estates, jointly or severally, as provided in chapter 23A-40.
+
+26-7A-32. There is hereby created a lien, enforceable as provided in chapter 23A-40, upon all the property, both real and personal, of the parents, jointly or severally, of any child involved in proceedings under this chapter or chapter 26-8A, 26-8B, or 26-8C to repay funds paid by the county for a court-appointed attorney for the child's parents or by the county or the state for the child. The county, on behalf of the county or the state, shall have a claim against the parents and their estates, jointly or severally, as provided in chapter 23A-40.
+
+adjudicated to be an abused or neglected child, a child in need of supervision or a delinquent child at the completion of the adjudicatory hearing and the proceedings are terminated.
+
+Signed February 23, 2002.
+
+Session Laws Menu | LRC Menu This page is maintained by the Legislative Research Council
+
+Session Laws Menu | LRC Menu This page is maintained by the Legislative Research Council
+
+This page is maintained by the Legislative Research Council
