@@ -1,0 +1,27 @@
+# 1997 Session Laws, Chapter 192 - Nighttime operation of motor vehicles without lights, exempts law enforcement officers
+
+(SB 214) Law enforcement officers exempted from the use of motor vehicle lights at night.
+
+Law enforcement officers exempted from the use of motor vehicle lights at night.
+
+BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF SOUTH DAKOTA: Section 1. That chapter 32-17 be amended by adding thereto a NEW SECTION to read as follows: The requirements of § 32-17-4 do not apply to a law enforcement officer, as defined in § 23-3- 27, while operating a motor vehicle owned, leased, or otherwise the property of the state or a political subdivision, in the performance of the officer's law enforcement duties if the officer's conduct is reasonable, and if the officer reasonably believes that operating the vehicle without lights is necessary under the circumstances to investigate a criminal violation or suspected criminal violation of state laws or rules, court orders, or municipal or county laws, ordinances, or regulations. A law enforcement officer may not operate a motor vehicle without lights under this section: (1) At speeds greater than what is reasonable and prudent under existing weather, road, and traffic conditions; (2) In situations in which the officer is an active participant in pursuing a motor vehicle; or (3) Contrary to written policies or procedures established by the law enforcement officer's employer. Signed March 11, 1997. _______________ Session Laws Menu | LRC Menu This page is maintained by the Legislative Research Council
+
+Section 1. That chapter 32-17 be amended by adding thereto a NEW SECTION to read as follows: The requirements of § 32-17-4 do not apply to a law enforcement officer, as defined in § 23-3- 27, while operating a motor vehicle owned, leased, or otherwise the property of the state or a political subdivision, in the performance of the officer's law enforcement duties if the officer's conduct is reasonable, and if the officer reasonably believes that operating the vehicle without lights is necessary under the circumstances to investigate a criminal violation or suspected criminal violation of state laws or rules, court orders, or municipal or county laws, ordinances, or regulations. A law enforcement officer may not operate a motor vehicle without lights under this section: (1) At speeds greater than what is reasonable and prudent under existing weather, road, and traffic conditions; (2) In situations in which the officer is an active participant in pursuing a motor vehicle; or (3) Contrary to written policies or procedures established by the law enforcement officer's employer. Signed March 11, 1997. _______________ Session Laws Menu | LRC Menu This page is maintained by the Legislative Research Council
+
+The requirements of § 32-17-4 do not apply to a law enforcement officer, as defined in § 23-3- 27, while operating a motor vehicle owned, leased, or otherwise the property of the state or a political subdivision, in the performance of the officer's law enforcement duties if the officer's conduct is reasonable, and if the officer reasonably believes that operating the vehicle without lights is necessary under the circumstances to investigate a criminal violation or suspected criminal violation of state laws or rules, court orders, or municipal or county laws, ordinances, or regulations. A law enforcement officer may not operate a motor vehicle without lights under this section: (1) At speeds greater than what is reasonable and prudent under existing weather, road, and traffic conditions; (2) In situations in which the officer is an active participant in pursuing a motor vehicle; or (3) Contrary to written policies or procedures established by the law enforcement officer's employer. Signed March 11, 1997. _______________ Session Laws Menu | LRC Menu This page is maintained by the Legislative Research Council
+
+(1) At speeds greater than what is reasonable and prudent under existing weather, road, and traffic conditions; (2) In situations in which the officer is an active participant in pursuing a motor vehicle; or (3) Contrary to written policies or procedures established by the law enforcement officer's employer. Signed March 11, 1997. _______________ Session Laws Menu | LRC Menu This page is maintained by the Legislative Research Council
+
+(2) In situations in which the officer is an active participant in pursuing a motor vehicle; or (3) Contrary to written policies or procedures established by the law enforcement officer's employer. Signed March 11, 1997. _______________ Session Laws Menu | LRC Menu This page is maintained by the Legislative Research Council
+
+(3) Contrary to written policies or procedures established by the law enforcement officer's employer. Signed March 11, 1997. _______________ Session Laws Menu | LRC Menu This page is maintained by the Legislative Research Council
+
+Signed March 11, 1997. _______________ Session Laws Menu | LRC Menu This page is maintained by the Legislative Research Council
+
+Signed March 11, 1997. _______________ Session Laws Menu | LRC Menu This page is maintained by the Legislative Research Council
+
+_______________ Session Laws Menu | LRC Menu This page is maintained by the Legislative Research Council
+
+Session Laws Menu | LRC Menu This page is maintained by the Legislative Research Council
+
+This page is maintained by the Legislative Research Council
