@@ -1,0 +1,13 @@
+# 1997 Session Laws, Chapter 100 - Character development, requires schools to teach
+
+BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF SOUTH DAKOTA: Section 1. That chapter 13-33 be amended by adding thereto a NEW SECTION to read as follows: Unless the governing body elects, by resolution, effective for not less than one or more than four school terms, to do otherwise, character development instruction shall be given in all public and nonpublic elementary and secondary schools in the state to impress upon the minds of the students the importance of citizenship, patriotism, honesty, self discipline, self respect, sexual abstinence, respect for the contributions of minority and ethnic groups to the heritage of South Dakota, regard for the elderly, and respect for authority. Signed March 19, 1997. _______________ Session Laws Menu | LRC Menu This page is maintained by the Legislative Research Council
+
+Section 1. That chapter 13-33 be amended by adding thereto a NEW SECTION to read as follows: Unless the governing body elects, by resolution, effective for not less than one or more than four school terms, to do otherwise, character development instruction shall be given in all public and nonpublic elementary and secondary schools in the state to impress upon the minds of the students the importance of citizenship, patriotism, honesty, self discipline, self respect, sexual abstinence, respect for the contributions of minority and ethnic groups to the heritage of South Dakota, regard for the elderly, and respect for authority. Signed March 19, 1997. _______________ Session Laws Menu | LRC Menu This page is maintained by the Legislative Research Council
+
+Unless the governing body elects, by resolution, effective for not less than one or more than four school terms, to do otherwise, character development instruction shall be given in all public and nonpublic elementary and secondary schools in the state to impress upon the minds of the students the importance of citizenship, patriotism, honesty, self discipline, self respect, sexual abstinence, respect for the contributions of minority and ethnic groups to the heritage of South Dakota, regard for the elderly, and respect for authority. Signed March 19, 1997. _______________ Session Laws Menu | LRC Menu This page is maintained by the Legislative Research Council
+
+Signed March 19, 1997. _______________ Session Laws Menu | LRC Menu This page is maintained by the Legislative Research Council
+
+Session Laws Menu | LRC Menu This page is maintained by the Legislative Research Council
+
+This page is maintained by the Legislative Research Council
