@@ -1,0 +1,19 @@
+# 1998 Session Laws, Chapter 326
+
+(SCR 98-21) In the Matter of the Amendment of SDCL 16-19-56.
+
+In the Matter of the Amendment of SDCL 16-19-56.
+
+* * * * IN THE MATTER OF THE AMENDMENT OF SDCL 16-19-56 RULE 98-21 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - A hearing having been held on February 20, 1998, at Pierre, South Dakota, relating to the amendment of SDCL 16-19-56, and the Court having considered the proposed amendment, the correspondence and oral presentations relating thereto, if any, and being fully advised in the premises, now, therefore, it is ORDERED that SDCL 16-19-56 be and it hereby amended to read in its entirety as follows: 16-19-56. Subpoena of attorney's record of client funds. The records required by § 16-18-20.1 may be subpoenaed by the attorney general or any member of the disciplinary board or its counsel in connection with any disciplinary investigation. IT IS FURTHER ORDERED that this rule shall become effective July 1, 1998. DATED at Pierre, South Dakota, this 10th day of March, 1998. _______________
+
+IN THE MATTER OF THE AMENDMENT OF SDCL 16-19-56 RULE 98-21 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - A hearing having been held on February 20, 1998, at Pierre, South Dakota, relating to the amendment of SDCL 16-19-56, and the Court having considered the proposed amendment, the correspondence and oral presentations relating thereto, if any, and being fully advised in the premises, now, therefore, it is ORDERED that SDCL 16-19-56 be and it hereby amended to read in its entirety as follows: 16-19-56. Subpoena of attorney's record of client funds. The records required by § 16-18-20.1 may be subpoenaed by the attorney general or any member of the disciplinary board or its counsel in connection with any disciplinary investigation. IT IS FURTHER ORDERED that this rule shall become effective July 1, 1998. DATED at Pierre, South Dakota, this 10th day of March, 1998. _______________
+
+A hearing having been held on February 20, 1998, at Pierre, South Dakota, relating to the amendment of SDCL 16-19-56, and the Court having considered the proposed amendment, the correspondence and oral presentations relating thereto, if any, and being fully advised in the premises, now, therefore, it is ORDERED that SDCL 16-19-56 be and it hereby amended to read in its entirety as follows: 16-19-56. Subpoena of attorney's record of client funds. The records required by § 16-18-20.1 may be subpoenaed by the attorney general or any member of the disciplinary board or its counsel in connection with any disciplinary investigation. IT IS FURTHER ORDERED that this rule shall become effective July 1, 1998. DATED at Pierre, South Dakota, this 10th day of March, 1998. _______________
+
+ORDERED that SDCL 16-19-56 be and it hereby amended to read in its entirety as follows: 16-19-56. Subpoena of attorney's record of client funds. The records required by § 16-18-20.1 may be subpoenaed by the attorney general or any member of the disciplinary board or its counsel in connection with any disciplinary investigation. IT IS FURTHER ORDERED that this rule shall become effective July 1, 1998. DATED at Pierre, South Dakota, this 10th day of March, 1998. _______________
+
+16-19-56. Subpoena of attorney's record of client funds. The records required by § 16-18-20.1 may be subpoenaed by the attorney general or any member of the disciplinary board or its counsel in connection with any disciplinary investigation. IT IS FURTHER ORDERED that this rule shall become effective July 1, 1998. DATED at Pierre, South Dakota, this 10th day of March, 1998. _______________
+
+Session Laws Menu | LRC Menu This page is maintained by the Legislative Research Council
+
+This page is maintained by the Legislative Research Council
