@@ -1,0 +1,27 @@
+# 2004 Session Laws, Chapter 136 - South Dakota Opportunity Scholarship Program reformed.
+
+(SB 11) South Dakota Opportunity Scholarship Program reformed.
+
+South Dakota Opportunity Scholarship Program reformed.
+
+Section 1. That § 13-55-30 be amended to read as follows: 13-55-30. There is established the regents South Dakota opportunity scholarship program to be administered by the Board of Regents. The purpose of the program is to allow South Dakota's most academically accomplished high school graduates to receive an affordable education at any university, college, or technical school that is accredited by the North Central Association of Colleges and Schools and that provides instruction from a campus located in South Dakota. Section 2. The term, regents scholarship program, wherever it is used in chapter 13-55 means South Dakota opportunity scholarship program. The Code Commission in future supplements and revisions of chapter 13-55 of the South Dakota Codified Laws, shall substitute the term, South Dakota opportunity scholarship program, and its derivatives for the term, regents scholarship program, and its derivatives. Section 3. That § 13-55-33 be amended to read as follows: 13-55-33. One-half of the annual scholarship award shall be paid to public institutions on behalf of eligible students there enrolled or directly to eligible students enrolled at nonpublic institutions at the beginning of the fall semester and the other half shall be paid at the beginning of the spring semester. The amount of the annual award shall be as follows:
+
+13-55-30. There is established the regents South Dakota opportunity scholarship program to be administered by the Board of Regents. The purpose of the program is to allow South Dakota's most academically accomplished high school graduates to receive an affordable education at any university, college, or technical school that is accredited by the North Central Association of Colleges and Schools and that provides instruction from a campus located in South Dakota. Section 2. The term, regents scholarship program, wherever it is used in chapter 13-55 means South Dakota opportunity scholarship program. The Code Commission in future supplements and revisions of chapter 13-55 of the South Dakota Codified Laws, shall substitute the term, South Dakota opportunity scholarship program, and its derivatives for the term, regents scholarship program, and its derivatives. Section 3. That § 13-55-33 be amended to read as follows: 13-55-33. One-half of the annual scholarship award shall be paid to public institutions on behalf of eligible students there enrolled or directly to eligible students enrolled at nonpublic institutions at the beginning of the fall semester and the other half shall be paid at the beginning of the spring semester. The amount of the annual award shall be as follows:
+
+Section 2. The term, regents scholarship program, wherever it is used in chapter 13-55 means South Dakota opportunity scholarship program. The Code Commission in future supplements and revisions of chapter 13-55 of the South Dakota Codified Laws, shall substitute the term, South Dakota opportunity scholarship program, and its derivatives for the term, regents scholarship program, and its derivatives. Section 3. That § 13-55-33 be amended to read as follows: 13-55-33. One-half of the annual scholarship award shall be paid to public institutions on behalf of eligible students there enrolled or directly to eligible students enrolled at nonpublic institutions at the beginning of the fall semester and the other half shall be paid at the beginning of the spring semester. The amount of the annual award shall be as follows:
+
+revisions of chapter 13-55 of the South Dakota Codified Laws, shall substitute the term, South Dakota opportunity scholarship program, and its derivatives for the term, regents scholarship program, and its derivatives. Section 3. That § 13-55-33 be amended to read as follows: 13-55-33. One-half of the annual scholarship award shall be paid to public institutions on behalf of eligible students there enrolled or directly to eligible students enrolled at nonpublic institutions at the beginning of the fall semester and the other half shall be paid at the beginning of the spring semester. The amount of the annual award shall be as follows:
+
+Section 3. That § 13-55-33 be amended to read as follows: 13-55-33. One-half of the annual scholarship award shall be paid to public institutions on behalf of eligible students there enrolled or directly to eligible students enrolled at nonpublic institutions at the beginning of the fall semester and the other half shall be paid at the beginning of the spring semester. The amount of the annual award shall be as follows:
+
+13-55-33. One-half of the annual scholarship award shall be paid to public institutions on behalf of eligible students there enrolled or directly to eligible students enrolled at nonpublic institutions at the beginning of the fall semester and the other half shall be paid at the beginning of the spring semester. The amount of the annual award shall be as follows:
+
+(1) One thousand dollars for the first year of attendance;
+
+(2) One thousand dollars for the second year of attendance;
+
+(3) One thousand five hundred dollars for the third year of attendance;
+
+(4) Two thousand five hundred dollars for the fourth year of attendance.
+
+Signed March 3, 2004.
