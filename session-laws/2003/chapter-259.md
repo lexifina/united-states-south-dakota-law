@@ -1,0 +1,15 @@
+# 2003 Session Laws, Chapter 259 - Workers compensation benefits to children of deceased employees.
+
+(SB 156) Workers' compensation benefits to children of deceased employees.
+
+Workers' compensation benefits to children of deceased employees.
+
+Section 1. That § 62-4-12 be amended to read as follows: 62-4-12. The amount of compensation which shall be paid for an injury to the employee resulting in death, if the employee leaves a spouse, child or children, shall be paid at the rate provided by § 62-4-3 for life or until remarriage in the case of a spouse , and in the event of remarriage . If the spouse remarries , two years' benefits shall be paid to the spouse in a lump sum ; and in the case of a child or . The amount of compensation which shall be paid for an injury to the employee resulting in death, if the employee leaves any children and no spouse, shall be paid at the rate provided by § 62-4-3 until the child is age eighteen or for life in the case of a any child or children who are is physically or mentally incapable of supporting themselves self-support or until age twenty-two if the for any child or children are enrolled as a full-time student in any accredited educational institution. If the child or children are any child is not in the custody of the surviving spouse, the compensation shall be divided pursuant to the provisions of § 29-1-5 section 2 of this Act . Section 2. That chapter 62-4 be amended by adding thereto a NEW SECTION to read as follows:
+
+62-4-12. The amount of compensation which shall be paid for an injury to the employee resulting in death, if the employee leaves a spouse, child or children, shall be paid at the rate provided by § 62-4-3 for life or until remarriage in the case of a spouse , and in the event of remarriage . If the spouse remarries , two years' benefits shall be paid to the spouse in a lump sum ; and in the case of a child or . The amount of compensation which shall be paid for an injury to the employee resulting in death, if the employee leaves any children and no spouse, shall be paid at the rate provided by § 62-4-3 until the child is age eighteen or for life in the case of a any child or children who are is physically or mentally incapable of supporting themselves self-support or until age twenty-two if the for any child or children are enrolled as a full-time student in any accredited educational institution. If the child or children are any child is not in the custody of the surviving spouse, the compensation shall be divided pursuant to the provisions of § 29-1-5 section 2 of this Act . Section 2. That chapter 62-4 be amended by adding thereto a NEW SECTION to read as follows:
+
+spouse, the compensation shall be divided pursuant to the provisions of § 29-1-5 section 2 of this Act . Section 2. That chapter 62-4 be amended by adding thereto a NEW SECTION to read as follows:
+
+Section 2. That chapter 62-4 be amended by adding thereto a NEW SECTION to read as follows:
+
+CODE COUNSEL NOTE: This bill was certified in accordance with section 4 of Article 4 of the Constitution of the State of South Dakota.
