@@ -1,0 +1,15 @@
+# 1997 Session Laws, Chapter 78 - Voter registration cards not files by county auditors, provides effective date
+
+BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF SOUTH DAKOTA: Section 1. That chapter 12-4 be amended by adding thereto a NEW SECTION to read as follows: A voter registration shall be considered to be effective on the date which the card is received by the county auditor. However, if the card was completed at one of the agencies listed in § 12-4-2, is received by the auditor within five days following any registration deadline and is dated by the deadline, the card shall be considered to be effective on the date which it was signed at the agency. If a card does not contain all of the information required by the form prescribed pursuant to § 12-4- 6, it shall be considered to be effective on the date all of the required information is supplied to the county auditor. Signed February 7, 1997. _______________ Session Laws Menu | LRC Menu This page is maintained by the Legislative Research Council
+
+Section 1. That chapter 12-4 be amended by adding thereto a NEW SECTION to read as follows: A voter registration shall be considered to be effective on the date which the card is received by the county auditor. However, if the card was completed at one of the agencies listed in § 12-4-2, is received by the auditor within five days following any registration deadline and is dated by the deadline, the card shall be considered to be effective on the date which it was signed at the agency. If a card does not contain all of the information required by the form prescribed pursuant to § 12-4- 6, it shall be considered to be effective on the date all of the required information is supplied to the county auditor. Signed February 7, 1997. _______________ Session Laws Menu | LRC Menu This page is maintained by the Legislative Research Council
+
+A voter registration shall be considered to be effective on the date which the card is received by the county auditor. However, if the card was completed at one of the agencies listed in § 12-4-2, is received by the auditor within five days following any registration deadline and is dated by the deadline, the card shall be considered to be effective on the date which it was signed at the agency. If a card does not contain all of the information required by the form prescribed pursuant to § 12-4- 6, it shall be considered to be effective on the date all of the required information is supplied to the county auditor. Signed February 7, 1997. _______________ Session Laws Menu | LRC Menu This page is maintained by the Legislative Research Council
+
+Signed February 7, 1997. _______________ Session Laws Menu | LRC Menu This page is maintained by the Legislative Research Council
+
+_______________ Session Laws Menu | LRC Menu This page is maintained by the Legislative Research Council
+
+Session Laws Menu | LRC Menu This page is maintained by the Legislative Research Council
+
+This page is maintained by the Legislative Research Council
