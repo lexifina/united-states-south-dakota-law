@@ -1,0 +1,11 @@
+# 2004 Session Laws, Chapter 34 - Rate of reimbursement increased when using a motorcycle on state business.
+
+(HB 1238) Rate of reimbursement increased when using a motorcycle on state business.
+
+Rate of reimbursement increased when using a motorcycle on state business.
+
+Section 1. That § 3-9-1 be amended to read as follows: 3-9-1. It shall be the duty of the The State Board of Finance, on or before the first of July each year, to shall prescribe a rate per mile which shall be paid to those operating privately owned motor cars automobiles and vehicles on state business for all departments thereof, which . Any person using a privately owned automobile or motorcycle shall be reimbursed at the same rate per mile. However, if no state vehicle is equipped for the transportation of a person with special needs, a different rate per mile may be established. The rate may be changed during a fiscal year with the prior approval of the Legislative Interim Appropriations Committee. It shall be lawful for the The state auditor to shall issue warrants covering automobile expense vehicle expenses at the rate so specified by said the State Board of Finance upon the sworn statement thereof of parties using such car of the party using the vehicle .
+
+3-9-1. It shall be the duty of the The State Board of Finance, on or before the first of July each year, to shall prescribe a rate per mile which shall be paid to those operating privately owned motor cars automobiles and vehicles on state business for all departments thereof, which . Any person using a privately owned automobile or motorcycle shall be reimbursed at the same rate per mile. However, if no state vehicle is equipped for the transportation of a person with special needs, a different rate per mile may be established. The rate may be changed during a fiscal year with the prior approval of the Legislative Interim Appropriations Committee. It shall be lawful for the The state auditor to shall issue warrants covering automobile expense vehicle expenses at the rate so specified by said the State Board of Finance upon the sworn statement thereof of parties using such car of the party using the vehicle .
+
+Signed February 25, 2004.
