@@ -1,0 +1,17 @@
+# 2000 Session Laws, Chapter 36 - Industrial board, local board composition revised.
+
+(SB 52) Industrial board, local board composition revised.
+
+Industrial board, local board composition revised.
+
+Section 1. That § 9-27-37 be amended to read as follows: 9-27-37. " Local industrial development corporation, " as that term is used in § 9-27-36, is any enterprise incorporated under the laws of the State of South Dakota, formed for the purpose of furthering the economic development of a community and its environs, and with authority to promote and assist in the growth and development of small business concerns in the areas covered by its operation. Such The corporation shall be organized as a nonprofit enterprise, and shall be composed of no fewer than twenty-five ten members in municipalities of the first class and no fewer than ten five in municipalities of the second and third class. A local industrial development corporation shall be principally composed of and controlled by persons residing or doing business in the locality. Such persons shall ordinarily constitute not less than at least seventy-five percent of the voting control of the local development corporation. No member of the development corporation may own in excess of twenty-five percent of the voting control in the development corporation if that member or that member's affiliated interests have direct pecuniary interest in a project involving an application under this section and § 9-27-36. The primary objective of the local industrial development corporation shall be to benefit the community as measured by increased employment, payroll, business volume, and corresponding factors. Signed February 28, 2000.
+
+9-27-37. " Local industrial development corporation, " as that term is used in § 9-27-36, is any enterprise incorporated under the laws of the State of South Dakota, formed for the purpose of furthering the economic development of a community and its environs, and with authority to promote and assist in the growth and development of small business concerns in the areas covered by its operation. Such The corporation shall be organized as a nonprofit enterprise, and shall be composed of no fewer than twenty-five ten members in municipalities of the first class and no fewer than ten five in municipalities of the second and third class. A local industrial development corporation shall be principally composed of and controlled by persons residing or doing business in the locality. Such persons shall ordinarily constitute not less than at least seventy-five percent of the voting control of the local development corporation. No member of the development corporation may own in excess of twenty-five percent of the voting control in the development corporation if that member or that member's affiliated interests have direct pecuniary interest in a project involving an application under this section and § 9-27-36. The primary objective of the local industrial development corporation shall be to benefit the community as measured by increased employment, payroll, business volume, and corresponding factors. Signed February 28, 2000.
+
+Signed February 28, 2000.
+
+Session Laws Menu | LRC Menu This page is maintained by the Legislative Research Council
+
+Session Laws Menu | LRC Menu This page is maintained by the Legislative Research Council
+
+This page is maintained by the Legislative Research Council
