@@ -1,0 +1,17 @@
+# 1997 Session Laws, Chapter 300 - Temporarily inactive employers, allows resumption of unemployment compensation experiance ratings
+
+(HB 1155) Out-of-state employers who resume operations in-state may assume their prior unemployment compensation experience-rating accounts.
+
+Out-of-state employers who resume operations in-state may assume their prior unemployment compensation experience-rating accounts.
+
+BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF SOUTH DAKOTA: Section 1. That § 61-5-31 be amended to read as follows: 61-5-31. Effective January 1, 1950, an employer who has had no employment in South Dakota subject to this title for five consecutive years shall be is required to establish a new experience-rating account for the determination of future contribution rates, and any balances or overdrafts in the experience-rating account established prior to the interruption of operations in South Dakota or the interruption of coverage under this title shall may not be used in the determination of such future rates. However, an entity that has never discontinued operations has the option of resuming its experience rating account balance if the entity again becomes an employer subject to this title within the immediately following second consecutive five-year period. Signed March 19, 1997. _______________ Session Laws Menu | LRC Menu This page is maintained by the Legislative Research Council
+
+Section 1. That § 61-5-31 be amended to read as follows: 61-5-31. Effective January 1, 1950, an employer who has had no employment in South Dakota subject to this title for five consecutive years shall be is required to establish a new experience-rating account for the determination of future contribution rates, and any balances or overdrafts in the experience-rating account established prior to the interruption of operations in South Dakota or the interruption of coverage under this title shall may not be used in the determination of such future rates. However, an entity that has never discontinued operations has the option of resuming its experience rating account balance if the entity again becomes an employer subject to this title within the immediately following second consecutive five-year period. Signed March 19, 1997. _______________ Session Laws Menu | LRC Menu This page is maintained by the Legislative Research Council
+
+61-5-31. Effective January 1, 1950, an employer who has had no employment in South Dakota subject to this title for five consecutive years shall be is required to establish a new experience-rating account for the determination of future contribution rates, and any balances or overdrafts in the experience-rating account established prior to the interruption of operations in South Dakota or the interruption of coverage under this title shall may not be used in the determination of such future rates. However, an entity that has never discontinued operations has the option of resuming its experience rating account balance if the entity again becomes an employer subject to this title within the immediately following second consecutive five-year period. Signed March 19, 1997. _______________ Session Laws Menu | LRC Menu This page is maintained by the Legislative Research Council
+
+Signed March 19, 1997. _______________ Session Laws Menu | LRC Menu This page is maintained by the Legislative Research Council
+
+Session Laws Menu | LRC Menu This page is maintained by the Legislative Research Council
+
+This page is maintained by the Legislative Research Council
