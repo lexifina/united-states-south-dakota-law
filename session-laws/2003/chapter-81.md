@@ -1,0 +1,11 @@
+# 2003 Session Laws, Chapter 81 - Constitutional amendments, initiated measures and referred laws to be designated in a certain manner.
+
+(SB 73) Constitutional amendments, initiated measures, and referred laws to be designated in a certain manner.
+
+Constitutional amendments, initiated measures, and referred laws to be designated in a certain manner.
+
+Section 1. That § 12-13-4 be amended to read as follows: 12-13-4. In the publication of constitutional amendments, initiated measures, or referred laws, and in official ballots upon which the same are submitted, the constitutional amendments shall be designated by letters and the initiated measures and referred laws shall be numbered consecutively. Beginning with the 2004 general election and each election thereafter, each constitutional amendment shall be consecutively designated by a letter until each letter of the alphabet has been used for purpose of preparing the official ballots and notices. If all the letters have been used, the next constitutional amendment shall be designated at the beginning of the alphabet. Beginning with the 2004 general election and each election thereafter, each initiated measure or referred law shall be consecutively designated by a number for the purpose of preparing the official ballots and notices.
+
+12-13-4. In the publication of constitutional amendments, initiated measures, or referred laws, and in official ballots upon which the same are submitted, the constitutional amendments shall be designated by letters and the initiated measures and referred laws shall be numbered consecutively. Beginning with the 2004 general election and each election thereafter, each constitutional amendment shall be consecutively designated by a letter until each letter of the alphabet has been used for purpose of preparing the official ballots and notices. If all the letters have been used, the next constitutional amendment shall be designated at the beginning of the alphabet. Beginning with the 2004 general election and each election thereafter, each initiated measure or referred law shall be consecutively designated by a number for the purpose of preparing the official ballots and notices.
+
+Signed March 4, 2003.
