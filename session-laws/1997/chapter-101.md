@@ -1,0 +1,13 @@
+# 1997 Session Laws, Chapter 101 - Food preparation for other entities, allows schools and certain others to offer
+
+BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF SOUTH DAKOTA: Section 1. That § 13-35-1 be amended to read as follows: 13-35-1. School districts and other agencies eligible under Title 42 United States Code § § 1751 to 1769, inclusive, and § § 1771 to 1786 1785 , inclusive, the National School Lunch Act and the Child Nutrition Act of 1966, may enter into contractual agreements with the Division of Education Services and Resources for the purpose of establishing school food services programs. Such The agreements and the operation of such programs shall be are subject to the provisions of this chapter and the rules for school food services programs as adopted by the South Dakota Board of Education. Signed March 17, 1997. _______________ Session Laws Menu | LRC Menu This page is maintained by the Legislative Research Council
+
+Section 1. That § 13-35-1 be amended to read as follows: 13-35-1. School districts and other agencies eligible under Title 42 United States Code § § 1751 to 1769, inclusive, and § § 1771 to 1786 1785 , inclusive, the National School Lunch Act and the Child Nutrition Act of 1966, may enter into contractual agreements with the Division of Education Services and Resources for the purpose of establishing school food services programs. Such The agreements and the operation of such programs shall be are subject to the provisions of this chapter and the rules for school food services programs as adopted by the South Dakota Board of Education. Signed March 17, 1997. _______________ Session Laws Menu | LRC Menu This page is maintained by the Legislative Research Council
+
+13-35-1. School districts and other agencies eligible under Title 42 United States Code § § 1751 to 1769, inclusive, and § § 1771 to 1786 1785 , inclusive, the National School Lunch Act and the Child Nutrition Act of 1966, may enter into contractual agreements with the Division of Education Services and Resources for the purpose of establishing school food services programs. Such The agreements and the operation of such programs shall be are subject to the provisions of this chapter and the rules for school food services programs as adopted by the South Dakota Board of Education. Signed March 17, 1997. _______________ Session Laws Menu | LRC Menu This page is maintained by the Legislative Research Council
+
+Signed March 17, 1997. _______________ Session Laws Menu | LRC Menu This page is maintained by the Legislative Research Council
+
+Session Laws Menu | LRC Menu This page is maintained by the Legislative Research Council
+
+This page is maintained by the Legislative Research Council
