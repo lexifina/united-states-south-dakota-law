@@ -1,0 +1,19 @@
+# 1998 Session Laws, Chapter 164 - Racing funds, redistributes.
+
+(SB 210) Appropriation made for domestic and sexual abuse shelter programs and child care programs.
+
+Appropriation made for domestic and sexual abuse shelter programs and child care programs.
+
+Section 1. The Commission of Gaming on or about July 15, 1998, shall transfer one hundred seventy-five thousand dollars from the special racing revolving fund and seventy-five thousand dollars from the South Dakota-bred racing fund to the Department of Social Services to provide grants to qualifying contractors according to the provisions of § § 25-10-26 to 25-10-33, inclusive. Section 2. The Commission of Gaming on or about July 15, 1998, shall transfer seventy thousand dollars from the special racing revolving fund and thirty thousand dollars from the South Dakota-bred racing fund to the Department of Social Services to provide grants to qualifying providers according to the provisions of § § 28-1-60 to 28-1-63, inclusive. Section 3. There is hereby appropriated the sum of three hundred fifty thousand dollars ($350,000) of other fund expenditure authority, or so much thereof as may be necessary, to the Department of Social Services to make grants as provided by sections 1 and 2 of this Act. Section 4. The secretary of social services shall approve vouchers and the state auditor shall draw warrants to pay expenditures authorized by this Act. Section 5. Any amounts appropriated in this Act not lawfully expended or obligated by June 30, 1999, shall revert in accordance with § 4-8-21. Signed March 13, 1998. _______________
+
+Section 2. The Commission of Gaming on or about July 15, 1998, shall transfer seventy thousand dollars from the special racing revolving fund and thirty thousand dollars from the South Dakota-bred racing fund to the Department of Social Services to provide grants to qualifying providers according to the provisions of § § 28-1-60 to 28-1-63, inclusive. Section 3. There is hereby appropriated the sum of three hundred fifty thousand dollars ($350,000) of other fund expenditure authority, or so much thereof as may be necessary, to the Department of Social Services to make grants as provided by sections 1 and 2 of this Act. Section 4. The secretary of social services shall approve vouchers and the state auditor shall draw warrants to pay expenditures authorized by this Act. Section 5. Any amounts appropriated in this Act not lawfully expended or obligated by June 30, 1999, shall revert in accordance with § 4-8-21. Signed March 13, 1998. _______________
+
+Section 3. There is hereby appropriated the sum of three hundred fifty thousand dollars ($350,000) of other fund expenditure authority, or so much thereof as may be necessary, to the Department of Social Services to make grants as provided by sections 1 and 2 of this Act. Section 4. The secretary of social services shall approve vouchers and the state auditor shall draw warrants to pay expenditures authorized by this Act. Section 5. Any amounts appropriated in this Act not lawfully expended or obligated by June 30, 1999, shall revert in accordance with § 4-8-21. Signed March 13, 1998. _______________
+
+Section 4. The secretary of social services shall approve vouchers and the state auditor shall draw warrants to pay expenditures authorized by this Act. Section 5. Any amounts appropriated in this Act not lawfully expended or obligated by June 30, 1999, shall revert in accordance with § 4-8-21. Signed March 13, 1998. _______________
+
+Section 5. Any amounts appropriated in this Act not lawfully expended or obligated by June 30, 1999, shall revert in accordance with § 4-8-21. Signed March 13, 1998. _______________
+
+Session Laws Menu | LRC Menu This page is maintained by the Legislative Research Council
+
+This page is maintained by the Legislative Research Council
