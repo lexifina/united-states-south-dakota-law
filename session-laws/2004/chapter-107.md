@@ -1,0 +1,13 @@
+# 2004 Session Laws, Chapter 107 - Election petition deadlines for certain elections revised.
+
+(HB 1007) Election petition deadlines for certain elections revised.
+
+Election petition deadlines for certain elections revised.
+
+Section 1. That § 12-11-3 be amended to read as follows: 12-11-3. Party nominations Each party nomination and independent petitions petition shall be filed with the secretary of state not less than forty-five days preceding the elections. Such nominations any election which is not combined with a primary or general election. If the election is conducted with a primary election, each party nomination and independent petition shall be filed by the first Tuesday in April. Each nomination shall be certified in a like manner as are nominations any other nomination for the purposes purpose of a general election and such elections . The election shall be conducted, canvassed, and the results certified as in a general elections election. If the election is conducted with a general election, each party nomination and independent petition shall be filed by the second Tuesday in August . Section 2. Whereas, this Act is necessary for the support of the state government and its existing public institutions, an emergency is hereby declared to exist, and this Act shall be in full force and effect from and after its passage and approval.
+
+12-11-3. Party nominations Each party nomination and independent petitions petition shall be filed with the secretary of state not less than forty-five days preceding the elections. Such nominations any election which is not combined with a primary or general election. If the election is conducted with a primary election, each party nomination and independent petition shall be filed by the first Tuesday in April. Each nomination shall be certified in a like manner as are nominations any other nomination for the purposes purpose of a general election and such elections . The election shall be conducted, canvassed, and the results certified as in a general elections election. If the election is conducted with a general election, each party nomination and independent petition shall be filed by the second Tuesday in August . Section 2. Whereas, this Act is necessary for the support of the state government and its existing public institutions, an emergency is hereby declared to exist, and this Act shall be in full force and effect from and after its passage and approval.
+
+Section 2. Whereas, this Act is necessary for the support of the state government and its existing public institutions, an emergency is hereby declared to exist, and this Act shall be in full force and effect from and after its passage and approval.
+
+Signed February 25, 2004.
