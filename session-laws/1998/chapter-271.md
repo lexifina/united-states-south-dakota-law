@@ -1,0 +1,15 @@
+# 1998 Session Laws, Chapter 271 - Nonprofit corporations, allows engaging in insurance business.
+
+(SB 168) Nonprofit organizations may form insurance companies.
+
+Nonprofit organizations may form insurance companies.
+
+Section 1. That § 47-22-4 be amended to read as follows: 47-22-4. Corporations may be organized under this chapter for any lawful purpose or purposes , including , without being limited to, any one or more of the following purposes: (1) Agricultural; (2) Animal husbandry; (3) Athletic; (4) Benevolent; (5) Charitable; (6) Civic; (7) Cultural; (8) Educational; (9) Eleemosynary; (10) Fraternal; (11) Horticultural; (12) Literary; (13) Patriotic; (14) Political; (15) Religious; (16) Scientific; (17) Social; and (18) Professional, commercial, industrial , or trade association ; provided that . However, labor unions, cooperative organizations, other than housing cooperatives, communals, and organizations subject to any of the provisions of the insurance or banking laws of this state shall may not be organized under this chapter. Notwithstanding any other provision of this title, any insurance organization formed under this chapter is subject to Title 58. Signed March 13, 1998. _______________
+
+47-22-4. Corporations may be organized under this chapter for any lawful purpose or purposes , including , without being limited to, any one or more of the following purposes: (1) Agricultural; (2) Animal husbandry; (3) Athletic; (4) Benevolent; (5) Charitable; (6) Civic; (7) Cultural; (8) Educational; (9) Eleemosynary; (10) Fraternal; (11) Horticultural; (12) Literary; (13) Patriotic; (14) Political; (15) Religious; (16) Scientific; (17) Social; and (18) Professional, commercial, industrial , or trade association ; provided that . However, labor unions, cooperative organizations, other than housing cooperatives, communals, and organizations subject to any of the provisions of the insurance or banking laws of this state shall may not be organized under this chapter. Notwithstanding any other provision of this title, any insurance organization formed under this chapter is subject to Title 58. Signed March 13, 1998. _______________
+
+(1) Agricultural; (2) Animal husbandry; (3) Athletic; (4) Benevolent; (5) Charitable; (6) Civic; (7) Cultural; (8) Educational; (9) Eleemosynary; (10) Fraternal; (11) Horticultural; (12) Literary; (13) Patriotic; (14) Political; (15) Religious; (16) Scientific; (17) Social; and (18) Professional, commercial, industrial , or trade association ; provided that . However, labor unions, cooperative organizations, other than housing cooperatives, communals, and organizations subject to any of the provisions of the insurance or banking laws of this state shall may not be organized under this chapter. Notwithstanding any other provision of this title, any insurance organization formed under this chapter is subject to Title 58. Signed March 13, 1998. _______________
+
+Session Laws Menu | LRC Menu This page is maintained by the Legislative Research Council
+
+This page is maintained by the Legislative Research Council
