@@ -1,0 +1,11 @@
+# 2003 Session Laws, Chapter 128 - Insufficient funds check, notice revised.
+
+(SB 72) Insufficient funds check, notice revised.
+
+Insufficient funds check, notice revised.
+
+Section 1. That § 22-41-3.1 be amended to read as follows: 22-41-3.1. The holder of an insufficient funds check shall, before presenting it to the state's attorney for prosecution, serve a notice of dishonor upon the writer of the check, by registered or certified mail, return receipt requested , or by first class mail, supported by an affidavit of mailing sworn and retained by the sender, in the United States mail and addressed to the recipient's most recent address known to the sender. If the notice is mailed and not returned as undeliverable by the United States Postal Service, notice shall be conclusively presumed to have been given on the date of mailing . The holder of the dishonored check shall upon return of the receipt hold it for a period of at least five days , or eight days if notice is given by first class mail, and upon the expiration of that period shall present the check with the attached bank return, return receipt or affidavit of mailing , and copy of the dishonor notice to the state's attorney for prosecution.
+
+22-41-3.1. The holder of an insufficient funds check shall, before presenting it to the state's attorney for prosecution, serve a notice of dishonor upon the writer of the check, by registered or certified mail, return receipt requested , or by first class mail, supported by an affidavit of mailing sworn and retained by the sender, in the United States mail and addressed to the recipient's most recent address known to the sender. If the notice is mailed and not returned as undeliverable by the United States Postal Service, notice shall be conclusively presumed to have been given on the date of mailing . The holder of the dishonored check shall upon return of the receipt hold it for a period of at least five days , or eight days if notice is given by first class mail, and upon the expiration of that period shall present the check with the attached bank return, return receipt or affidavit of mailing , and copy of the dishonor notice to the state's attorney for prosecution.
+
+Signed March 7, 2003.
