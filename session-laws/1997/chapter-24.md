@@ -1,0 +1,13 @@
+# 1997 Session Laws, Chapter 24 - Medical savings accounts for public employees, requires study
+
+BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF SOUTH DAKOTA: Section 1. The Bureau of Personnel shall conduct an analysis of the financial feasibility of offering a medical savings account program as an additional health coverage option for enrollees of the public employee group health insurance plan as provided in chapter 3-12A. If it is concluded, following the completion of the analysis, that a medical savings account program would not be more costly than the existing coverage options, the bureau shall design a medical savings account program as an additional health coverage option for enrollees of the public employee group health insurance plan and a means of implementing it. A report of the analysis, and if applicable, the medical savings account program to be offered and the plan for its implementation, shall be submitted to the Governor no later than December 1, 1997. Signed March 19, 1997. _______________ Session Laws Menu | LRC Menu This page is maintained by the Legislative Research Council
+
+Section 1. The Bureau of Personnel shall conduct an analysis of the financial feasibility of offering a medical savings account program as an additional health coverage option for enrollees of the public employee group health insurance plan as provided in chapter 3-12A. If it is concluded, following the completion of the analysis, that a medical savings account program would not be more costly than the existing coverage options, the bureau shall design a medical savings account program as an additional health coverage option for enrollees of the public employee group health insurance plan and a means of implementing it. A report of the analysis, and if applicable, the medical savings account program to be offered and the plan for its implementation, shall be submitted to the Governor no later than December 1, 1997. Signed March 19, 1997. _______________ Session Laws Menu | LRC Menu This page is maintained by the Legislative Research Council
+
+employee group health insurance plan and a means of implementing it. A report of the analysis, and if applicable, the medical savings account program to be offered and the plan for its implementation, shall be submitted to the Governor no later than December 1, 1997. Signed March 19, 1997. _______________ Session Laws Menu | LRC Menu This page is maintained by the Legislative Research Council
+
+Signed March 19, 1997. _______________ Session Laws Menu | LRC Menu This page is maintained by the Legislative Research Council
+
+Session Laws Menu | LRC Menu This page is maintained by the Legislative Research Council
+
+This page is maintained by the Legislative Research Council
