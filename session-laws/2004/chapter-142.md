@@ -1,0 +1,9 @@
+# 2004 Session Laws, Chapter 142 - Fees chargeable for legal publications set by the Bureau of Administration.
+
+(HB 1069) Fees chargeable for legal publications set by the Bureau of Administration.
+
+Fees chargeable for legal publications set by the Bureau of Administration.
+
+Section 1. That § 17-2-19 be amended to read as follows: 17-2-19. If any legal publication of anything is required or allowed by law, and no other fee is prescribed for that publication, the Bureau of Administration shall establish, by rules promulgated pursuant to chapter 1-26, the maximum fee which may be charged for the publication shall be established pursuant to chapter 1-26 by the state director of purchasing and printing, who . The bureau shall annually review and adjust rates to reflect changes in economic conditions within the newspaper industry and the general economy. The director bureau shall consult with representatives of the daily and weekly newspaper industry and with representatives of local units of governments. The effective date of this section is July 1, 1991.
+
+17-2-19. If any legal publication of anything is required or allowed by law, and no other fee is prescribed for that publication, the Bureau of Administration shall establish, by rules promulgated pursuant to chapter 1-26, the maximum fee which may be charged for the publication shall be established pursuant to chapter 1-26 by the state director of purchasing and printing, who . The bureau shall annually review and adjust rates to reflect changes in economic conditions within the newspaper industry and the general economy. The director bureau shall consult with representatives of the daily and weekly newspaper industry and with representatives of local units of governments. The effective date of this section is July 1, 1991.
