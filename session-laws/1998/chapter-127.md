@@ -1,0 +1,13 @@
+# 1998 Session Laws, Chapter 127 - Earnings exempt from garnishment, increases.
+
+(HB 1198) Federal reference to exemptions from garnishment law amended.
+
+Federal reference to exemptions from garnishment law amended.
+
+Section 1. That § 21-18-51 be amended to read as follows: 21-18-51. The maximum part of the aggregate disposable earnings of an individual for any workweek which is subject to garnishment may not exceed the lesser of: (1) Twenty percent of disposable earnings for that week; (2) The amount by which disposable earnings for that week exceed forty times the federal minimum hourly wage prescribed by section 6(a)(1) of the Fair Labor Standards Act of 1938, as amended and in effect on January 1, September 1, 1997, Pub. L. 95-151; 91 Stat. 1245; 29 U.S.C. 206, or any equivalent multiple thereof prescribed by regulation by the secretary of labor in case of earnings for any pay period other than a week, in effect at the time the earnings are payable less twenty-five dollars per week for each dependent family member residing with the garnishment debtor other than the garnishment debtor himself or herself. The restrictions of subdivisions (1) and (2) do not apply in the case of any order of any court for the support of any person or any order of any court of bankruptcy under Title 11 of the United States Code. Signed February 12, 1998. _______________
+
+21-18-51. The maximum part of the aggregate disposable earnings of an individual for any workweek which is subject to garnishment may not exceed the lesser of: (1) Twenty percent of disposable earnings for that week; (2) The amount by which disposable earnings for that week exceed forty times the federal minimum hourly wage prescribed by section 6(a)(1) of the Fair Labor Standards Act of 1938, as amended and in effect on January 1, September 1, 1997, Pub. L. 95-151; 91 Stat. 1245; 29 U.S.C. 206, or any equivalent multiple thereof prescribed by regulation by the secretary of labor in case of earnings for any pay period other than a week, in effect at the time the earnings are payable less twenty-five dollars per week for each dependent family member residing with the garnishment debtor other than the garnishment debtor himself or herself. The restrictions of subdivisions (1) and (2) do not apply in the case of any order of any court for the support of any person or any order of any court of bankruptcy under Title 11 of the United States Code. Signed February 12, 1998. _______________
+
+Session Laws Menu | LRC Menu This page is maintained by the Legislative Research Council
+
+This page is maintained by the Legislative Research Council
