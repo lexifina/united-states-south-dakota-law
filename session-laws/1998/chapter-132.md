@@ -1,0 +1,15 @@
+# 1998 Session Laws, Chapter 132 - Simple assault, penalty increased.
+
+(SB 133) Penalty increased for third-offense simple assault.
+
+Penalty increased for third-offense simple assault.
+
+Section 1. That § 22-18-1 be amended to read as follows: 22-18-1. Any person who: (1) Attempts to cause bodily injury to another, other than a law enforcement officer engaged in the performance of his duties, and has the actual ability to cause the injury; (2) Recklessly causes bodily injury to another; (3) Negligently causes bodily injury to another with a dangerous weapon; (4) Attempts by physical menace to put another in fear of imminent serious bodily harm, with or without the actual ability to seriously harm the other person; or (5) Intentionally causes bodily injury to another which does not result in serious bodily injury; is guilty of simple assault. Simple assault is a Class 1 misdemeanor. However, if the defendant has been convicted of two or more violations of this section within five years of committing the current offense, the defendant is guilty of a Class 6 felony. Signed February 24, 1998. _______________
+
+22-18-1. Any person who: (1) Attempts to cause bodily injury to another, other than a law enforcement officer engaged in the performance of his duties, and has the actual ability to cause the injury; (2) Recklessly causes bodily injury to another; (3) Negligently causes bodily injury to another with a dangerous weapon; (4) Attempts by physical menace to put another in fear of imminent serious bodily harm, with or without the actual ability to seriously harm the other person; or (5) Intentionally causes bodily injury to another which does not result in serious bodily injury; is guilty of simple assault. Simple assault is a Class 1 misdemeanor. However, if the defendant has been convicted of two or more violations of this section within five years of committing the current offense, the defendant is guilty of a Class 6 felony. Signed February 24, 1998. _______________
+
+(1) Attempts to cause bodily injury to another, other than a law enforcement officer engaged in the performance of his duties, and has the actual ability to cause the injury; (2) Recklessly causes bodily injury to another; (3) Negligently causes bodily injury to another with a dangerous weapon; (4) Attempts by physical menace to put another in fear of imminent serious bodily harm, with or without the actual ability to seriously harm the other person; or (5) Intentionally causes bodily injury to another which does not result in serious bodily injury; is guilty of simple assault. Simple assault is a Class 1 misdemeanor. However, if the defendant has been convicted of two or more violations of this section within five years of committing the current offense, the defendant is guilty of a Class 6 felony. Signed February 24, 1998. _______________
+
+Session Laws Menu | LRC Menu This page is maintained by the Legislative Research Council
+
+This page is maintained by the Legislative Research Council
