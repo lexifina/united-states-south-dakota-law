@@ -1,0 +1,23 @@
+# 1997 Session Laws, Chapter 275 - Regulation of mortgage brokers, transfers from real estate commission to division of banking
+
+(HB 1051) Duty to regulate mortgage brokers transferred.
+
+Duty to regulate mortgage brokers transferred.
+
+BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF SOUTH DAKOTA: Section 1. That chapter 54-14 be amended by adding thereto a NEW SECTION to read as follows: The regulation of mortgage brokers is transferred from the Real Estate Commission to the Division of Banking of the Department of Commerce and Regulation. Upon application, the Division of Banking shall renew a mortgage broker's license at the end of its term. Any license fees shall be prorated on a per month basis to the end of the next licensing term. Section 2. That § 54-14-4 be amended to read as follows: 54-14-4. No bank, bank holding company or subsidiary thereof, trust company, national bank or savings and loan association or licensee under chapter 54-4 authorized to do business in this state or mortgage real estate broker licensed under chapter 36-21 36-21A is required to obtain a license under this chapter. Section 3. That § 36-21A-8 be repealed. Signed February 7, 1997. _______________ Session Laws Menu | LRC Menu This page is maintained by the Legislative Research Council
+
+Section 1. That chapter 54-14 be amended by adding thereto a NEW SECTION to read as follows: The regulation of mortgage brokers is transferred from the Real Estate Commission to the Division of Banking of the Department of Commerce and Regulation. Upon application, the Division of Banking shall renew a mortgage broker's license at the end of its term. Any license fees shall be prorated on a per month basis to the end of the next licensing term. Section 2. That § 54-14-4 be amended to read as follows: 54-14-4. No bank, bank holding company or subsidiary thereof, trust company, national bank or savings and loan association or licensee under chapter 54-4 authorized to do business in this state or mortgage real estate broker licensed under chapter 36-21 36-21A is required to obtain a license under this chapter. Section 3. That § 36-21A-8 be repealed. Signed February 7, 1997. _______________ Session Laws Menu | LRC Menu This page is maintained by the Legislative Research Council
+
+The regulation of mortgage brokers is transferred from the Real Estate Commission to the Division of Banking of the Department of Commerce and Regulation. Upon application, the Division of Banking shall renew a mortgage broker's license at the end of its term. Any license fees shall be prorated on a per month basis to the end of the next licensing term. Section 2. That § 54-14-4 be amended to read as follows: 54-14-4. No bank, bank holding company or subsidiary thereof, trust company, national bank or savings and loan association or licensee under chapter 54-4 authorized to do business in this state or mortgage real estate broker licensed under chapter 36-21 36-21A is required to obtain a license under this chapter. Section 3. That § 36-21A-8 be repealed. Signed February 7, 1997. _______________ Session Laws Menu | LRC Menu This page is maintained by the Legislative Research Council
+
+Section 2. That § 54-14-4 be amended to read as follows: 54-14-4. No bank, bank holding company or subsidiary thereof, trust company, national bank or savings and loan association or licensee under chapter 54-4 authorized to do business in this state or mortgage real estate broker licensed under chapter 36-21 36-21A is required to obtain a license under this chapter. Section 3. That § 36-21A-8 be repealed. Signed February 7, 1997. _______________ Session Laws Menu | LRC Menu This page is maintained by the Legislative Research Council
+
+54-14-4. No bank, bank holding company or subsidiary thereof, trust company, national bank or savings and loan association or licensee under chapter 54-4 authorized to do business in this state or mortgage real estate broker licensed under chapter 36-21 36-21A is required to obtain a license under this chapter. Section 3. That § 36-21A-8 be repealed. Signed February 7, 1997. _______________ Session Laws Menu | LRC Menu This page is maintained by the Legislative Research Council
+
+Section 3. That § 36-21A-8 be repealed. Signed February 7, 1997. _______________ Session Laws Menu | LRC Menu This page is maintained by the Legislative Research Council
+
+Signed February 7, 1997. _______________ Session Laws Menu | LRC Menu This page is maintained by the Legislative Research Council
+
+Session Laws Menu | LRC Menu This page is maintained by the Legislative Research Council
+
+This page is maintained by the Legislative Research Council
