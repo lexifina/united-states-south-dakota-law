@@ -1,0 +1,19 @@
+# 2005 Session Laws, Chapter 84 - Tobacco distributors and wholesalers, civil penalties for not complying with cigarette regulations.
+
+(SB 26) Tobacco distributors and wholesalers, civil penalties for not complying with cigarette regulations.
+
+Tobacco distributors and wholesalers, civil penalties for not complying with cigarette regulations.
+
+Section 1. That § 10-50-80 be amended to read as follows: 10-50-80. No later than twenty days after the end of each calendar quarter, and more frequently if so directed by the secretary, each distributor and wholesaler shall submit information concerning each nonparticipating manufacturer as the secretary requires to facilitate compliance with §§ 10- 50-72 to 10-50-92, inclusive, including, a list by brand family of the total number of cigarettes or, in the case of roll-your-own, the equivalent stick count, for which the distributor or wholesaler affixed cigarette tax stamps or imprints to a cigarette package, or otherwise paid the cigarette tax due during the previous calendar quarter. The distributor or wholesaler shall maintain and make available to the secretary all invoices and documentation of sales of all nonparticipating manufacturer cigarettes and any other information relied upon in reporting to the secretary for a period of six years. The secretary may, in addition to any other provision of law, impose and collect a monetary penalty in an amount not to exceed five hundred dollars per day, for the failure of a distributor or wholesaler to timely or accurately comply with this section. Any monetary penalty collected pursuant to this section shall be deposited in the state general fund. Section 2. That § 10-50-82 be amended to read as follows: 10-50-82. No distributor or wholesaler or other person may:
+
+10-50-80. No later than twenty days after the end of each calendar quarter, and more frequently if so directed by the secretary, each distributor and wholesaler shall submit information concerning each nonparticipating manufacturer as the secretary requires to facilitate compliance with §§ 10- 50-72 to 10-50-92, inclusive, including, a list by brand family of the total number of cigarettes or, in the case of roll-your-own, the equivalent stick count, for which the distributor or wholesaler affixed cigarette tax stamps or imprints to a cigarette package, or otherwise paid the cigarette tax due during the previous calendar quarter. The distributor or wholesaler shall maintain and make available to the secretary all invoices and documentation of sales of all nonparticipating manufacturer cigarettes and any other information relied upon in reporting to the secretary for a period of six years. The secretary may, in addition to any other provision of law, impose and collect a monetary penalty in an amount not to exceed five hundred dollars per day, for the failure of a distributor or wholesaler to timely or accurately comply with this section. Any monetary penalty collected pursuant to this section shall be deposited in the state general fund. Section 2. That § 10-50-82 be amended to read as follows: 10-50-82. No distributor or wholesaler or other person may:
+
+Section 2. That § 10-50-82 be amended to read as follows: 10-50-82. No distributor or wholesaler or other person may:
+
+10-50-82. No distributor or wholesaler or other person may:
+
+(1) Affix a South Dakota cigarette tax stamp or imprint to a package or other container of cigarettes, or pay South Dakota cigarette tax on cigarettes of a tobacco product manufacturer or brand family not included in the directory; or
+
+(2) Sell or distribute, or acquire, hold, own, possess, transport, import, or cause to be imported, cigarettes of a tobacco product manufacturer or brand family not included in the directory that the distributor, wholesaler, or other person knows or should know are intended for distribution or sale in this state.
+
+Signed March 2, 2005
