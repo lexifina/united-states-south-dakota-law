@@ -1,0 +1,17 @@
+# 2000 Session Laws, Chapter 72 - Election board members, the procedure to appoint, revised.
+
+(SB 15) Election board members, the procedure to appoint, revised.
+
+Election board members, the procedure to appoint, revised.
+
+Section 1. That § 12-15-3 be amended to read as follows: 12-15-3. In the appointment of the members of the precinct election board and of the counting board under pursuant to this chapter, if three or more parties have candidates on the official ballot, one precinct deputy shall be appointed from each party whose candidate for Governor in the last gubernatorial election had at least fifteen percent of the votes as shown by the precinct returns. If two parties have candidates on such ballots, the members of the precinct election board shall be selected from each party and the party receiving a majority of the votes cast for Governor in the election precinct at the last preceding gubernatorial election shall have a majority of the members of the precinct election board. In all cases the The precinct superintendent shall belong to the party whose candidate received the most votes for Governor in the last gubernatorial election in that precinct. If a precinct has been created since the last election, the precinct superintendent shall belong to the party which received the most votes for Governor in the county in the last gubernatorial election. If no list is provided by a party's county central committee pursuant to § 12- 15-1, any registered voter who is not affiliated with a party as provided in this section may be chosen as a precinct election board member for the party which did not submit the list within time frame specified in § 12-15-1. Signed February 28, 2000.
+
+12-15-3. In the appointment of the members of the precinct election board and of the counting board under pursuant to this chapter, if three or more parties have candidates on the official ballot, one precinct deputy shall be appointed from each party whose candidate for Governor in the last gubernatorial election had at least fifteen percent of the votes as shown by the precinct returns. If two parties have candidates on such ballots, the members of the precinct election board shall be selected from each party and the party receiving a majority of the votes cast for Governor in the election precinct at the last preceding gubernatorial election shall have a majority of the members of the precinct election board. In all cases the The precinct superintendent shall belong to the party whose candidate received the most votes for Governor in the last gubernatorial election in that precinct. If a precinct has been created since the last election, the precinct superintendent shall belong to the party which received the most votes for Governor in the county in the last gubernatorial election. If no list is provided by a party's county central committee pursuant to § 12- 15-1, any registered voter who is not affiliated with a party as provided in this section may be chosen as a precinct election board member for the party which did not submit the list within time frame specified in § 12-15-1. Signed February 28, 2000.
+
+Signed February 28, 2000.
+
+Session Laws Menu | LRC Menu This page is maintained by the Legislative Research Council
+
+Session Laws Menu | LRC Menu This page is maintained by the Legislative Research Council
+
+This page is maintained by the Legislative Research Council
