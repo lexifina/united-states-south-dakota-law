@@ -1,0 +1,25 @@
+# 1997 Session Laws, Chapter 114 - Judicial Qualifications Commission members, allows two consecutive terms
+
+(SB 95) Judicial Qualifications Commission members may serve two terms.
+
+Judicial Qualifications Commission members may serve two terms.
+
+BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF SOUTH DAKOTA: Section 1. That § 16-1A-2 be amended to read as follows: 16-1A-2. There is hereby created a Commission on Judicial Qualifications which shall consist of seven members as follows : (1) Two judges of the circuit court, elected by the judicial conference; (2) Three members of the bar practicing law in this state, no more than two of whom shall may be of the same political party , appointed by the president of the state bar; and (3) Two citizens who are not judges, retired judges or members of the state bar, and not of the same political party, appointed by the Governor. The term of office for a commission member is four years. No person shall may serve more than one term two terms as a member of the commission. Signed February 14, 1997. _______________ Session Laws Menu | LRC Menu This page is maintained by the Legislative Research Council
+
+Section 1. That § 16-1A-2 be amended to read as follows: 16-1A-2. There is hereby created a Commission on Judicial Qualifications which shall consist of seven members as follows : (1) Two judges of the circuit court, elected by the judicial conference; (2) Three members of the bar practicing law in this state, no more than two of whom shall may be of the same political party , appointed by the president of the state bar; and (3) Two citizens who are not judges, retired judges or members of the state bar, and not of the same political party, appointed by the Governor. The term of office for a commission member is four years. No person shall may serve more than one term two terms as a member of the commission. Signed February 14, 1997. _______________ Session Laws Menu | LRC Menu This page is maintained by the Legislative Research Council
+
+16-1A-2. There is hereby created a Commission on Judicial Qualifications which shall consist of seven members as follows : (1) Two judges of the circuit court, elected by the judicial conference; (2) Three members of the bar practicing law in this state, no more than two of whom shall may be of the same political party , appointed by the president of the state bar; and (3) Two citizens who are not judges, retired judges or members of the state bar, and not of the same political party, appointed by the Governor. The term of office for a commission member is four years. No person shall may serve more than one term two terms as a member of the commission. Signed February 14, 1997. _______________ Session Laws Menu | LRC Menu This page is maintained by the Legislative Research Council
+
+(1) Two judges of the circuit court, elected by the judicial conference; (2) Three members of the bar practicing law in this state, no more than two of whom shall may be of the same political party , appointed by the president of the state bar; and (3) Two citizens who are not judges, retired judges or members of the state bar, and not of the same political party, appointed by the Governor. The term of office for a commission member is four years. No person shall may serve more than one term two terms as a member of the commission. Signed February 14, 1997. _______________ Session Laws Menu | LRC Menu This page is maintained by the Legislative Research Council
+
+(2) Three members of the bar practicing law in this state, no more than two of whom shall may be of the same political party , appointed by the president of the state bar; and (3) Two citizens who are not judges, retired judges or members of the state bar, and not of the same political party, appointed by the Governor. The term of office for a commission member is four years. No person shall may serve more than one term two terms as a member of the commission. Signed February 14, 1997. _______________ Session Laws Menu | LRC Menu This page is maintained by the Legislative Research Council
+
+(3) Two citizens who are not judges, retired judges or members of the state bar, and not of the same political party, appointed by the Governor. The term of office for a commission member is four years. No person shall may serve more than one term two terms as a member of the commission. Signed February 14, 1997. _______________ Session Laws Menu | LRC Menu This page is maintained by the Legislative Research Council
+
+The term of office for a commission member is four years. No person shall may serve more than one term two terms as a member of the commission. Signed February 14, 1997. _______________ Session Laws Menu | LRC Menu This page is maintained by the Legislative Research Council
+
+Signed February 14, 1997. _______________ Session Laws Menu | LRC Menu This page is maintained by the Legislative Research Council
+
+Session Laws Menu | LRC Menu This page is maintained by the Legislative Research Council
+
+This page is maintained by the Legislative Research Council
