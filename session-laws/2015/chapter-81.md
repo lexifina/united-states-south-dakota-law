@@ -1,0 +1,11 @@
+# 2015 Session Laws, Chapter 81
+
+(HB 1101) Local control over curriculum and methods of instruction.
+
+Local control over curriculum and methods of instruction.
+
+Section 1. That § 13-1-12.1 be amended to read as follows: 13-1-12.1. The South Dakota Board of Education shall promulgate rules pursuant to chapter 1-26 to establish standards for the classification and accreditation of schools within this state, to establish standards for preparation of certified personnel, to set forth procedures for determining the eligibility of school districts to receive state foundation aid effective January 1, 1997, to adopt policies and rules necessary to establish standards and procedures for career and technical education and to establish curriculum requirements for a recommended high school program for all public and nonpublic schools within the state. The recommended high school program shall include a rigorous high school curriculum in both academic and career and technical courses. The requirements of the recommended program shall be aligned to the academic content standards developed pursuant to § 13-3-48 and shall, at a minimum, include the content standards tested pursuant to § 13-3-55.
+
+13-1-12.1. The South Dakota Board of Education shall promulgate rules pursuant to chapter 1-26 to establish standards for the classification and accreditation of schools within this state, to establish standards for preparation of certified personnel, to set forth procedures for determining the eligibility of school districts to receive state foundation aid effective January 1, 1997, to adopt policies and rules necessary to establish standards and procedures for career and technical education and to establish curriculum requirements for a recommended high school program for all public and nonpublic schools within the state. The recommended high school program shall include a rigorous high school curriculum in both academic and career and technical courses. The requirements of the recommended program shall be aligned to the academic content standards developed pursuant to § 13-3-48 and shall, at a minimum, include the content standards tested pursuant to § 13-3-55.
+
+Signed March 10, 2015
