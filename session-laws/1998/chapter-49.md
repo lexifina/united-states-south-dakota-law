@@ -1,0 +1,17 @@
+# 1998 Session Laws, Chapter 49 - Manufactured housing, specifies which are classified as real property.
+
+(HB 1051) Certain manufactured homes classified as real property.
+
+Certain manufactured homes classified as real property.
+
+Section 1. That § 10-4-2.4 be amended to read as follows: 10-4-2.4. Real property, for the purposes of ad valorem taxation, includes manufactured homes as defined in subdivision 32-3-1(6) with a manufactured statement of origin dated after October 31, model year of 1997 or newer . This section does not apply to any manufactured home in the inventory of any dealer as defined in subdivision 32-7A-1(1). Section 2. That § 10-4-2.6 be amended to read as follows: 10-4-2.6. If a manufactured home with a manufactured statement of origin dated after October 31, model year of 1997 or newer , is sold by a licensed manufactured home dealer, the dealer shall complete the manufactured home listing form, as prescribed by the secretary of revenue, and send the completed form to the director of equalization of the county in which the manufactured home was delivered. The form shall be sent within thirty days after the delivery of the manufactured home. Signed March 13, 1998. _______________
+
+10-4-2.4. Real property, for the purposes of ad valorem taxation, includes manufactured homes as defined in subdivision 32-3-1(6) with a manufactured statement of origin dated after October 31, model year of 1997 or newer . This section does not apply to any manufactured home in the inventory of any dealer as defined in subdivision 32-7A-1(1). Section 2. That § 10-4-2.6 be amended to read as follows: 10-4-2.6. If a manufactured home with a manufactured statement of origin dated after October 31, model year of 1997 or newer , is sold by a licensed manufactured home dealer, the dealer shall complete the manufactured home listing form, as prescribed by the secretary of revenue, and send the completed form to the director of equalization of the county in which the manufactured home was delivered. The form shall be sent within thirty days after the delivery of the manufactured home. Signed March 13, 1998. _______________
+
+Section 2. That § 10-4-2.6 be amended to read as follows: 10-4-2.6. If a manufactured home with a manufactured statement of origin dated after October 31, model year of 1997 or newer , is sold by a licensed manufactured home dealer, the dealer shall complete the manufactured home listing form, as prescribed by the secretary of revenue, and send the completed form to the director of equalization of the county in which the manufactured home was delivered. The form shall be sent within thirty days after the delivery of the manufactured home. Signed March 13, 1998. _______________
+
+10-4-2.6. If a manufactured home with a manufactured statement of origin dated after October 31, model year of 1997 or newer , is sold by a licensed manufactured home dealer, the dealer shall complete the manufactured home listing form, as prescribed by the secretary of revenue, and send the completed form to the director of equalization of the county in which the manufactured home was delivered. The form shall be sent within thirty days after the delivery of the manufactured home. Signed March 13, 1998. _______________
+
+Session Laws Menu | LRC Menu This page is maintained by the Legislative Research Council
+
+This page is maintained by the Legislative Research Council
