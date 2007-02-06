@@ -1,0 +1,41 @@
+# 2007 Session Laws, Chapter 1 - South Dakota Energy Infrastructure Authority updated.
+
+(SB 58) South Dakota Energy Infrastructure Authority updated.
+
+South Dakota Energy Infrastructure Authority updated.
+
+Section 1. That § 1-16I-2 be amended to read as follows: 1-16I-2. The South Dakota Energy Infrastructure Authority is created as a body corporate and politic to diversify and expand the state's economy by developing in this state the energy production facilities and the energy transmission facilities necessary to produce and transport energy to markets within the state and outside of the state. Section 2. That § 1-16I-5 be amended to read as follows: 1-16I-5. In order to finance energy transmission facilities as authorized pursuant to this chapter, the authority may issue and have outstanding bonds to finance such facilities in an amount not to exceed one billion dollars. However, no bonds may be issued until the issuance of the bonds is specifically approved by an act of the Legislature. The authority shall have contracts sufficient to justify the issuance of bonds. Section 3. That § 1-16I-6 be amended to read as follows: 1-16I-6. The authority shall:
+
+1-16I-2. The South Dakota Energy Infrastructure Authority is created as a body corporate and politic to diversify and expand the state's economy by developing in this state the energy production facilities and the energy transmission facilities necessary to produce and transport energy to markets within the state and outside of the state. Section 2. That § 1-16I-5 be amended to read as follows: 1-16I-5. In order to finance energy transmission facilities as authorized pursuant to this chapter, the authority may issue and have outstanding bonds to finance such facilities in an amount not to exceed one billion dollars. However, no bonds may be issued until the issuance of the bonds is specifically approved by an act of the Legislature. The authority shall have contracts sufficient to justify the issuance of bonds. Section 3. That § 1-16I-6 be amended to read as follows: 1-16I-6. The authority shall:
+
+Section 2. That § 1-16I-5 be amended to read as follows: 1-16I-5. In order to finance energy transmission facilities as authorized pursuant to this chapter, the authority may issue and have outstanding bonds to finance such facilities in an amount not to exceed one billion dollars. However, no bonds may be issued until the issuance of the bonds is specifically approved by an act of the Legislature. The authority shall have contracts sufficient to justify the issuance of bonds. Section 3. That § 1-16I-6 be amended to read as follows: 1-16I-6. The authority shall:
+
+1-16I-5. In order to finance energy transmission facilities as authorized pursuant to this chapter, the authority may issue and have outstanding bonds to finance such facilities in an amount not to exceed one billion dollars. However, no bonds may be issued until the issuance of the bonds is specifically approved by an act of the Legislature. The authority shall have contracts sufficient to justify the issuance of bonds. Section 3. That § 1-16I-6 be amended to read as follows: 1-16I-6. The authority shall:
+
+Section 3. That § 1-16I-6 be amended to read as follows: 1-16I-6. The authority shall:
+
+1-16I-6. The authority shall:
+
+(1) Meet with any interested owner of transmission lines in South Dakota and any interested generator and distributor of electricity to consumers in South Dakota by August first each year to understand the generation of electricity in South Dakota and the transmission enhancements needed for the transmission of electricity to, from, and within South Dakota, and to analyze how the authority could proactively assist in developing the generation and transmission infrastructure;
+
+(2) Report its findings and make recommendations to the Governor, the Legislature, and the South Dakota congressional delegation by December first of each year concerning what the private sector, the state, and the federal government can do to create and enhance the generation of electricity in South Dakota and the transmission of electricity to, from, and within South Dakota. The report due December 1, 2005 2007 , shall address and quantify market opportunities for the development, use in-state, and export of South Dakota's enormous wind power resource , including, as appropriate, the export of South Dakota's enormous wind power resource ;
+
+(3) Annually evaluate state laws and rules affecting electric generation and electric transmission and make recommendations to the Governor and the Legislature for improvements by December first of each year ;
+
+(4) Annually evaluate federal laws and rules affecting electric generation and electric transmission and make recommendations to the South Dakota congressional delegation for improvements by December first of each year;
+
+(5) Identify opportunities where owners of transmission lines in South Dakota and generators and distributors of electricity to consumers in South Dakota can cooperate to improve and increase electric transmission in South Dakota and communicate those opportunities to owners, generators, and distributors of electricity in South Dakota;
+
+(6) Assist any entity that wants to build new or upgrade existing electric transmission facilities to, from, and within South Dakota by helping the entity develop a business plan and identify financing options; and
+
+1-16I-9. Members of the board shall receive compensation for the performance of their duties as established by the Legislature in accordance with § 4-7-10.4 from the funds of the authority. Members may be reimbursed at rates established by the Bureau of Personnel Board of Finance for necessary expenses, including travel and lodging expenses, incurred in connection with the performance of their duties as members. Section 5. That § 1-16I-12 be amended to read as follows: 1-16I-12. The board shall meet on the call of the chair, upon the written request of four three members of the board, or upon the request of the executive director. Section 6. That § 1-16I-13 be amended to read as follows: 1-16I-13. A majority of the members of the board constitute a quorum for the transaction of business. All official acts of the authority shall require the affirmative vote of at least four three members of the board at a meeting of the board at which the members casting those affirmative votes are present.
+
+Section 5. That § 1-16I-12 be amended to read as follows: 1-16I-12. The board shall meet on the call of the chair, upon the written request of four three members of the board, or upon the request of the executive director. Section 6. That § 1-16I-13 be amended to read as follows: 1-16I-13. A majority of the members of the board constitute a quorum for the transaction of business. All official acts of the authority shall require the affirmative vote of at least four three members of the board at a meeting of the board at which the members casting those affirmative votes are present.
+
+1-16I-12. The board shall meet on the call of the chair, upon the written request of four three members of the board, or upon the request of the executive director. Section 6. That § 1-16I-13 be amended to read as follows: 1-16I-13. A majority of the members of the board constitute a quorum for the transaction of business. All official acts of the authority shall require the affirmative vote of at least four three members of the board at a meeting of the board at which the members casting those affirmative votes are present.
+
+Section 6. That § 1-16I-13 be amended to read as follows: 1-16I-13. A majority of the members of the board constitute a quorum for the transaction of business. All official acts of the authority shall require the affirmative vote of at least four three members of the board at a meeting of the board at which the members casting those affirmative votes are present.
+
+1-16I-13. A majority of the members of the board constitute a quorum for the transaction of business. All official acts of the authority shall require the affirmative vote of at least four three members of the board at a meeting of the board at which the members casting those affirmative votes are present.
+
+Signed February 6, 2007
