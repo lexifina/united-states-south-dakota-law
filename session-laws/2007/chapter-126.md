@@ -1,0 +1,15 @@
+# 2007 Session Laws, Chapter 126 - Appropriation for costs related to payments to sparse school districts.
+
+(SB 30) Appropriation for costs related to payments to sparse school districts.
+
+Appropriation for costs related to payments to sparse school districts.
+
+Section 1. There is hereby appropriated from the general fund the sum of three hundred fifty seven thousand two hundred thirteen dollars ($ 357,213 ), or so much thereof as may be necessary, to the Department of Education to be distributed to sparse school districts according to the formula specified in § § 13-13-78 and 13-13-79. Section 2. The secretary of the Department of Education shall approve vouchers and the state auditor shall draw warrants to pay expenditures authorized by this Act. Section 3. There is hereby appropriated from the general fund the sum of one million eight hundred thousand dollars ($ 1,800,000 ), or so much thereof as may be necessary, to the Department of Education to be distributed to sparse school districts according to the formula specified in § § 13- 13-78 and 13-13-79. Section 4. Whereas, sections 1 and 2 of this Act are necessary for the support of the state government and its existing public institutions, an emergency is hereby declared to exist, and sections 1 and 2 of this Act shall be in full force and effect from and after its passage and approval.
+
+Section 2. The secretary of the Department of Education shall approve vouchers and the state auditor shall draw warrants to pay expenditures authorized by this Act. Section 3. There is hereby appropriated from the general fund the sum of one million eight hundred thousand dollars ($ 1,800,000 ), or so much thereof as may be necessary, to the Department of Education to be distributed to sparse school districts according to the formula specified in § § 13- 13-78 and 13-13-79. Section 4. Whereas, sections 1 and 2 of this Act are necessary for the support of the state government and its existing public institutions, an emergency is hereby declared to exist, and sections 1 and 2 of this Act shall be in full force and effect from and after its passage and approval.
+
+Section 3. There is hereby appropriated from the general fund the sum of one million eight hundred thousand dollars ($ 1,800,000 ), or so much thereof as may be necessary, to the Department of Education to be distributed to sparse school districts according to the formula specified in § § 13- 13-78 and 13-13-79. Section 4. Whereas, sections 1 and 2 of this Act are necessary for the support of the state government and its existing public institutions, an emergency is hereby declared to exist, and sections 1 and 2 of this Act shall be in full force and effect from and after its passage and approval.
+
+Section 4. Whereas, sections 1 and 2 of this Act are necessary for the support of the state government and its existing public institutions, an emergency is hereby declared to exist, and sections 1 and 2 of this Act shall be in full force and effect from and after its passage and approval.
+
+Signed March 13, 2007
