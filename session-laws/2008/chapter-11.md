@@ -1,0 +1,11 @@
+# 2008 Session Laws, Chapter 11
+
+(SB 19) Executive director of the science and technology authority duties prescribed.
+
+Executive director of the science and technology authority duties prescribed.
+
+Section 1. That § 1-16H-9 be amended to read as follows: 1-16H-9. The board may appoint an executive director. The executive director may not be a member of the board. The executive director shall hold office at the discretion of the board. The executive director shall be the chief administrative and operational officer of the authority, shall direct and supervise its administrative affairs and general management, shall perform such other duties as may be prescribed from time to time by the board , and shall receive compensation fixed by the board. The executive director shall attend all meetings of the board. However, no action of the board or the authority is invalid on account of the absence of the executive director from a meeting. The board may engage the services of such other agents and employees as they deem the board deems appropriate , including attorneys, appraisers, scientists, researchers, engineers, accountants, credit analysts, and other consultants, and may prescribe their duties and fix their compensation.
+
+1-16H-9. The board may appoint an executive director. The executive director may not be a member of the board. The executive director shall hold office at the discretion of the board. The executive director shall be the chief administrative and operational officer of the authority, shall direct and supervise its administrative affairs and general management, shall perform such other duties as may be prescribed from time to time by the board , and shall receive compensation fixed by the board. The executive director shall attend all meetings of the board. However, no action of the board or the authority is invalid on account of the absence of the executive director from a meeting. The board may engage the services of such other agents and employees as they deem the board deems appropriate , including attorneys, appraisers, scientists, researchers, engineers, accountants, credit analysts, and other consultants, and may prescribe their duties and fix their compensation.
+
+Signed February 20, 2008
