@@ -1,0 +1,11 @@
+# 2008 Session Laws, Chapter 64
+
+(SB 2) Public access restricted to certain information in the master voter registration list.
+
+Public access restricted to certain information in the master voter registration list.
+
+Section 1. That § 12-4-9 be amended to read as follows: 12-4-9. The county auditor shall maintain and safeguard a file of voters in computer format that contains each person registered in each voting precinct within the county. This file shall be known as the master registration file and shall be, at all times during office hours, open to public inspection. However, public access to social security numbers and driver license numbers contained in the master registration file shall be restricted prohibited . Public access to each voter's day and month of birth shall be restricted. Public access to the voter's year of birth is not restricted. The master registration file shall contain all information from each voter's registration card except the description of the location of the voter's residence. The master registration file shall also include the date of the last election the voter has voted in and when the voter's information was last updated. The master registration file may also contain additional voter history information.
+
+12-4-9. The county auditor shall maintain and safeguard a file of voters in computer format that contains each person registered in each voting precinct within the county. This file shall be known as the master registration file and shall be, at all times during office hours, open to public inspection. However, public access to social security numbers and driver license numbers contained in the master registration file shall be restricted prohibited . Public access to each voter's day and month of birth shall be restricted. Public access to the voter's year of birth is not restricted. The master registration file shall contain all information from each voter's registration card except the description of the location of the voter's residence. The master registration file shall also include the date of the last election the voter has voted in and when the voter's information was last updated. The master registration file may also contain additional voter history information.
+
+Signed February 27, 2008
