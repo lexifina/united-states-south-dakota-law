@@ -1,0 +1,11 @@
+# 2008 Session Laws, Chapter 60
+
+(SB 163) The initiation of changes to a county comprehensive plan, method revised.
+
+The initiation of changes to a county comprehensive plan, method revised.
+
+Section 1. That § 11-2-28 be amended to read as follows: 11-2-28. The plan, ordinances, restrictions, and boundaries adopted pursuant to this chapter may be amended, supplemented, changed, modified, or repealed by action of the board. Any such modification or repeal shall be proposed in a resolution or ordinance, as appropriate, presented to the board for adoption in the same manner and upon the same notice as required for the adoption of the original resolution or ordinance. The amendment, supplement, change, modification, or repeal may be requested through a petition by thirty percent of the landowners in the zoning district or districts requesting change. For purposes of this section, the term, landowner, means any person who owns land in the county as evidenced by records in the offices of the register of deeds and clerk of courts. If land is sold under a contract for deed that is of record in the office of the register of deeds in the county, both the landowner and the individual purchaser of the land, as named in the contract, are treated as landowners.
+
+11-2-28. The plan, ordinances, restrictions, and boundaries adopted pursuant to this chapter may be amended, supplemented, changed, modified, or repealed by action of the board. Any such modification or repeal shall be proposed in a resolution or ordinance, as appropriate, presented to the board for adoption in the same manner and upon the same notice as required for the adoption of the original resolution or ordinance. The amendment, supplement, change, modification, or repeal may be requested through a petition by thirty percent of the landowners in the zoning district or districts requesting change. For purposes of this section, the term, landowner, means any person who owns land in the county as evidenced by records in the offices of the register of deeds and clerk of courts. If land is sold under a contract for deed that is of record in the office of the register of deeds in the county, both the landowner and the individual purchaser of the land, as named in the contract, are treated as landowners.
+
+Signed March 13, 2008
