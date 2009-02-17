@@ -1,0 +1,11 @@
+# 2009 Session Laws, Chapter 151
+
+(HB 1133) Specialty license plates may be placed on motorcycles.
+
+Specialty license plates may be placed on motorcycles.
+
+Section 1. That § 32-5-136 be amended to read as follows: 32-5-136. An owner of a motor vehicle, who is a resident of this state, who has a valid South Dakota driver's license or South Dakota identification number as assigned by the Department of Public Safety, may upon request receive a set of specialty license plates that allow for the placement of an organization decal on the plates. The specialty plates are in lieu of regular license plates issued by the county treasurer and may only be used on noncommercial vehicles that are licensed according to §§ 32-5-6 and , 32-5-6.3 , and 32-5-9 . If the specialty plates are requested at the time of initial application for title and registration of the vehicle, no additional fees are charged for the plates above the costs involved in registering the vehicle. If the specialty plates are requested later or if the vehicle has current South Dakota plates, the owner shall surrender the current plates and pay a ten dollar fee for the specialty plates. This fee is in addition to any applicable costs involved in the registration of the vehicle.
+
+32-5-136. An owner of a motor vehicle, who is a resident of this state, who has a valid South Dakota driver's license or South Dakota identification number as assigned by the Department of Public Safety, may upon request receive a set of specialty license plates that allow for the placement of an organization decal on the plates. The specialty plates are in lieu of regular license plates issued by the county treasurer and may only be used on noncommercial vehicles that are licensed according to §§ 32-5-6 and , 32-5-6.3 , and 32-5-9 . If the specialty plates are requested at the time of initial application for title and registration of the vehicle, no additional fees are charged for the plates above the costs involved in registering the vehicle. If the specialty plates are requested later or if the vehicle has current South Dakota plates, the owner shall surrender the current plates and pay a ten dollar fee for the specialty plates. This fee is in addition to any applicable costs involved in the registration of the vehicle.
+
+Signed February 17, 2009
