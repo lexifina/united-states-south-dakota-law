@@ -1,0 +1,11 @@
+# 2009 Session Laws, Chapter 65
+
+(HB 1233) Campaign finance reporting of the expenditures of certain organizations, revised.
+
+Campaign finance reporting of the expenditures of certain organizations, revised.
+
+Section 1. That § 12-27-18 be amended to read as follows: 12-27-18. No organization may make a contribution to a candidate committee, political action committee, or political party or make an independent expenditure expressly advocating the election or defeat of a candidate. An organization may make a contribution to a ballot question committee organized solely for the purpose of influencing an election on a ballot question and independent expenditures regarding the placement of a ballot question on the ballot or the adoption or defeat of a ballot question. Any organization making expenditures, equal to or exceeding fifty percent of the organization's annual gross income, for the adoption or defeat of a ballot measure is a ballot question committee. The prohibitions of this section do not apply to independent expenditures expressly advocating the election or defeat of a candidate by a qualified nonprofit corporation from its treasury funds. An organization may create a political action committee. A violation of this section is a Class 1 misdemeanor.
+
+12-27-18. No organization may make a contribution to a candidate committee, political action committee, or political party or make an independent expenditure expressly advocating the election or defeat of a candidate. An organization may make a contribution to a ballot question committee organized solely for the purpose of influencing an election on a ballot question and independent expenditures regarding the placement of a ballot question on the ballot or the adoption or defeat of a ballot question. Any organization making expenditures, equal to or exceeding fifty percent of the organization's annual gross income, for the adoption or defeat of a ballot measure is a ballot question committee. The prohibitions of this section do not apply to independent expenditures expressly advocating the election or defeat of a candidate by a qualified nonprofit corporation from its treasury funds. An organization may create a political action committee. A violation of this section is a Class 1 misdemeanor.
+
+Signed March 11, 2009
