@@ -1,0 +1,17 @@
+# 2009 Session Laws, Chapter 5
+
+(HB 1081) Appropriation to defray operation costs of the 24/7 sobriety program.
+
+Appropriation to defray operation costs of the 24/7 sobriety program.
+
+Section 1. There is hereby appropriated from the law enforcement officers training fund the sum of one hundred sixteen thousand dollars ($ 116,000 ), or so much thereof as may be necessary, to the Office of the Attorney General's 24/7 sobriety fund, to defray costs of operating the 24/7 sobriety program. Section 2. There is hereby appropriated the sum of two hundred fifty-four thousand five hundred fifty-three dollars ($ 254,553 ), or so much thereof as may be necessary, in other fund expenditure authority to the Division of Criminal Investigation for costs related to the operation of the 24/7 sobriety project. Section 3. The attorney general shall approve vouchers and the state auditor shall draw warrants to pay expenditures authorized by this Act. Section 4. Any amounts appropriated in this Act not lawfully expended or obligated by June 30, 2010 , shall revert in accordance with the procedures prescribed in chapter 4-8. Section 5. Whereas, this Act is necessary for the support of the state government and its existing public institutions, an emergency is hereby declared to exist, and this Act shall be in full force and effect from and after its passage and approval.
+
+Section 2. There is hereby appropriated the sum of two hundred fifty-four thousand five hundred fifty-three dollars ($ 254,553 ), or so much thereof as may be necessary, in other fund expenditure authority to the Division of Criminal Investigation for costs related to the operation of the 24/7 sobriety project. Section 3. The attorney general shall approve vouchers and the state auditor shall draw warrants to pay expenditures authorized by this Act. Section 4. Any amounts appropriated in this Act not lawfully expended or obligated by June 30, 2010 , shall revert in accordance with the procedures prescribed in chapter 4-8. Section 5. Whereas, this Act is necessary for the support of the state government and its existing public institutions, an emergency is hereby declared to exist, and this Act shall be in full force and effect from and after its passage and approval.
+
+Section 3. The attorney general shall approve vouchers and the state auditor shall draw warrants to pay expenditures authorized by this Act. Section 4. Any amounts appropriated in this Act not lawfully expended or obligated by June 30, 2010 , shall revert in accordance with the procedures prescribed in chapter 4-8. Section 5. Whereas, this Act is necessary for the support of the state government and its existing public institutions, an emergency is hereby declared to exist, and this Act shall be in full force and effect from and after its passage and approval.
+
+Section 4. Any amounts appropriated in this Act not lawfully expended or obligated by June 30, 2010 , shall revert in accordance with the procedures prescribed in chapter 4-8. Section 5. Whereas, this Act is necessary for the support of the state government and its existing public institutions, an emergency is hereby declared to exist, and this Act shall be in full force and effect from and after its passage and approval.
+
+Section 5. Whereas, this Act is necessary for the support of the state government and its existing public institutions, an emergency is hereby declared to exist, and this Act shall be in full force and effect from and after its passage and approval.
+
+Signed March 11, 2009
