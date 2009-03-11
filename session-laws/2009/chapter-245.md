@@ -1,0 +1,11 @@
+# 2009 Session Laws, Chapter 245
+
+(SB 59) Filing fee for the siting of energy facilities increased.
+
+Filing fee for the siting of energy facilities increased.
+
+Section 1. That § 49-41B-12 be amended to read as follows: 49-41B-12. At the time of filing an application as required in § 49-41B-11 or as subsequently required by the Public Utilities Commission commission , an applicant shall deposit with the commission an initial amount to be determined by the commission based upon the estimated cost of investigating, reviewing, processing, and serving notice of an application. The amount shall be deposited with the state treasurer and credited to a subfund within the designated revenue fund and shall be disbursed on vouchers approved by the commission for the actual cost of investigation investigating , reviewing, processing, and serving notice of said the application. The maximum fee chargeable may not exceed one-quarter of one percent of the first one hundred million dollars of estimated construction cost , and may not exceed plus one-twentieth of one percent of all additional estimated construction costs of the facility. However, the minimum total fee chargeable may not be less than eight thousand dollars.
+
+49-41B-12. At the time of filing an application as required in § 49-41B-11 or as subsequently required by the Public Utilities Commission commission , an applicant shall deposit with the commission an initial amount to be determined by the commission based upon the estimated cost of investigating, reviewing, processing, and serving notice of an application. The amount shall be deposited with the state treasurer and credited to a subfund within the designated revenue fund and shall be disbursed on vouchers approved by the commission for the actual cost of investigation investigating , reviewing, processing, and serving notice of said the application. The maximum fee chargeable may not exceed one-quarter of one percent of the first one hundred million dollars of estimated construction cost , and may not exceed plus one-twentieth of one percent of all additional estimated construction costs of the facility. However, the minimum total fee chargeable may not be less than eight thousand dollars.
+
+Signed March 11, 2009
