@@ -1,0 +1,11 @@
+# 2009 Session Laws, Chapter 80
+
+(SB 165) Private, nonprofit benevolent organizations may assist in funding certain school curricula, activities, and programs.
+
+Private, nonprofit benevolent organizations may assist in funding certain school curricula, activities, and programs.
+
+Section 1. The governing board of any school district organized pursuant to chapter 13-5 may authorize one or more private, nonprofit benevolent organizations to, independently of the control of the school district, accept and solicit donations, gifts, grants, or other private financial resources for the ultimate benefit of the educational or interscholastic activities of the school district. Funds collected pursuant to this Act shall be offered, at an appropriate time, to the governing board of the school. If accepted, such funds shall be used for the expansion and enhancement of academic curricula, for the support of interscholastic activities, for the initiation or support of musical, forensic, civic, technologic, or similar extracurricular instruction or programs, for special trips or activities supporting core school activities, or other programs or activities of substantial benefit to the educational environment of the school district. None of the funds may be used for capital acquisition, debt retirement, or ordinary expenditures or expenses. Section 2. Any private, nonprofit benevolent organization authorized pursuant to section 1 of this Act may propose, advocate, or suggest to the governing board of the school district that the funds proffered by the organization be utilized with regard to various curricula, activities, or other programs. However, the governing board is not obligated to accept or expend any funds, nor is the organization obligated to provide any funds, unless both are mutually agreed as to terms and purposes.
+
+Section 2. Any private, nonprofit benevolent organization authorized pursuant to section 1 of this Act may propose, advocate, or suggest to the governing board of the school district that the funds proffered by the organization be utilized with regard to various curricula, activities, or other programs. However, the governing board is not obligated to accept or expend any funds, nor is the organization obligated to provide any funds, unless both are mutually agreed as to terms and purposes.
+
+Signed March 13, 2009
