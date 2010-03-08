@@ -1,0 +1,11 @@
+# 2010 Session Laws, Chapter 136
+
+(HB 1071) Parental liability increased for willful acts of a child.
+
+Parental liability increased for willful acts of a child.
+
+Section 1. That § 25-5-15 be amended to read as follows: 25-5-15. Any person, firm, association, private or public corporation, including the State of South Dakota and its political subdivisions, suffering damages to real, personal, or mixed property, or personal injury, through the any malicious and willful act or acts of a minor child or children under the age of eighteen years while residing with their the child's parents, shall have therefor has a cause of action against and may recover of from the parents of such child or children . In each case the amount of recovery against one or both of the parents shall be is limited to actual damages of fifteen hundred two thousand five hundred dollars and the taxable court costs, and does not apply to damages proximately caused through the operation of a motor vehicle by the minor child or children . If the issue is disputed, any determination that a parent is not responsible for the full amount of actual damages and costs authorized by this section shall be justified in a specific finding, in writing or on the record.
+
+25-5-15. Any person, firm, association, private or public corporation, including the State of South Dakota and its political subdivisions, suffering damages to real, personal, or mixed property, or personal injury, through the any malicious and willful act or acts of a minor child or children under the age of eighteen years while residing with their the child's parents, shall have therefor has a cause of action against and may recover of from the parents of such child or children . In each case the amount of recovery against one or both of the parents shall be is limited to actual damages of fifteen hundred two thousand five hundred dollars and the taxable court costs, and does not apply to damages proximately caused through the operation of a motor vehicle by the minor child or children . If the issue is disputed, any determination that a parent is not responsible for the full amount of actual damages and costs authorized by this section shall be justified in a specific finding, in writing or on the record.
+
+Signed March 8, 2010
