@@ -1,0 +1,11 @@
+# 2010 Session Laws, Chapter 245
+
+(HB 1254) Assignment of insurance benefits to funeral homes.
+
+Assignment of insurance benefits to funeral homes.
+
+Section 1. That § 58-37A-17 be amended to read as follows: 58-37A-17. The owner of a benefit contract may change the beneficiaries in accordance with the laws or rules of the society unless the owner waives this right by specifically requesting in writing that the beneficiary designation be irrevocable. A society may, through its laws or rules, limit the scope of beneficiary designations and shall provide that no revocable beneficiary may obtain any vested interest in the proceeds of any certificate until the certificate has become due and payable in conformity with the provisions of the benefit contract. A society shall honor the request of the owner of a benefit contract to assign the contract to, or designate an irrevocable beneficiary of, a trust which provides for the payment of funeral or burial related expenses and is established by the insured, the insurer, or owner of the benefit contract, unless the request does not conform to the laws or rules of the society. In no event may the certificate proceeds paid to such a trust exceed the actual funeral or burial related expenses incurred.
+
+58-37A-17. The owner of a benefit contract may change the beneficiaries in accordance with the laws or rules of the society unless the owner waives this right by specifically requesting in writing that the beneficiary designation be irrevocable. A society may, through its laws or rules, limit the scope of beneficiary designations and shall provide that no revocable beneficiary may obtain any vested interest in the proceeds of any certificate until the certificate has become due and payable in conformity with the provisions of the benefit contract. A society shall honor the request of the owner of a benefit contract to assign the contract to, or designate an irrevocable beneficiary of, a trust which provides for the payment of funeral or burial related expenses and is established by the insured, the insurer, or owner of the benefit contract, unless the request does not conform to the laws or rules of the society. In no event may the certificate proceeds paid to such a trust exceed the actual funeral or burial related expenses incurred.
+
+Signed March 10, 2010
