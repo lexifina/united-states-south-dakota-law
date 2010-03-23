@@ -1,0 +1,11 @@
+# 2010 Session Laws, Chapter 128
+
+(HB 1177) Use limited of suspended impositions of sentence to the same defendant.
+
+Use limited of suspended impositions of sentence to the same defendant.
+
+Section 1. That § 23A-27-13 be amended to read as follows: 23A-27-13. Upon receiving a verdict or plea of guilty for a misdemeanor or felony not punishable by death or life imprisonment by a person never before convicted of a crime which at the time of conviction thereof would constitute a felony in this state, a court having jurisdiction of the defendant, when if satisfied that the ends of justice and the best interest of the public as well as the defendant will be served thereby , may, without entering a judgment of guilt, and with the consent of the defendant, suspend the imposition of sentence and place the defendant on probation for such period and upon such terms and conditions as the court may deem best. No person who has previously been granted, whether in this state or any other, a suspended imposition of sentence is eligible to be granted a second suspended imposition of sentence. A court may revoke such suspension at any time during the probationary period and impose and execute sentence without diminishment or credit for any of the probationary period.
+
+23A-27-13. Upon receiving a verdict or plea of guilty for a misdemeanor or felony not punishable by death or life imprisonment by a person never before convicted of a crime which at the time of conviction thereof would constitute a felony in this state, a court having jurisdiction of the defendant, when if satisfied that the ends of justice and the best interest of the public as well as the defendant will be served thereby , may, without entering a judgment of guilt, and with the consent of the defendant, suspend the imposition of sentence and place the defendant on probation for such period and upon such terms and conditions as the court may deem best. No person who has previously been granted, whether in this state or any other, a suspended imposition of sentence is eligible to be granted a second suspended imposition of sentence. A court may revoke such suspension at any time during the probationary period and impose and execute sentence without diminishment or credit for any of the probationary period.
+
+Signed March 23, 2010
