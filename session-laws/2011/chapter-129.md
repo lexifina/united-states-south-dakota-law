@@ -1,0 +1,13 @@
+# 2011 Session Laws, Chapter 129
+
+(SB 37) Appropriation for the construction and renovation of a combined minimum security and parole facility in Rapid City.
+
+Appropriation for the construction and renovation of a combined minimum security and parole facility in Rapid City.
+
+Section 1. That section 1 of chapter 135 of the 2010 Session Laws be amended to read as follows: Section 1. There is hereby appropriated from the general fund the sum of one million eight hundred thousand dollars ($1,800,000), the sum of eight hundred twenty-five thousand dollars ($825,000) two million six hundred twenty-five thousand dollars ($2,625,000) in other fund expenditure authority, and the sum of one million one hundred seventy-five thousand dollars ($1,175,000) in federal fund expenditure authority, or so much thereof as may be necessary, to the Department of Corrections for the purpose of designing, renovating, and constructing, furnishing and equipping a correctional unit including heating, air conditioning, plumbing, water, sewer, electric facilities, architectural and engineering services, asbestos abatement, and such other services and improvements as may be required. Section 2. Whereas, this Act is necessary for the support of the state government and its existing public institutions, an emergency is hereby declared to exist, and this Act shall be in full force and effect from and after its passage and approval.
+
+Section 1. There is hereby appropriated from the general fund the sum of one million eight hundred thousand dollars ($1,800,000), the sum of eight hundred twenty-five thousand dollars ($825,000) two million six hundred twenty-five thousand dollars ($2,625,000) in other fund expenditure authority, and the sum of one million one hundred seventy-five thousand dollars ($1,175,000) in federal fund expenditure authority, or so much thereof as may be necessary, to the Department of Corrections for the purpose of designing, renovating, and constructing, furnishing and equipping a correctional unit including heating, air conditioning, plumbing, water, sewer, electric facilities, architectural and engineering services, asbestos abatement, and such other services and improvements as may be required. Section 2. Whereas, this Act is necessary for the support of the state government and its existing public institutions, an emergency is hereby declared to exist, and this Act shall be in full force and effect from and after its passage and approval.
+
+Section 2. Whereas, this Act is necessary for the support of the state government and its existing public institutions, an emergency is hereby declared to exist, and this Act shall be in full force and effect from and after its passage and approval.
+
+Signed March 3, 2011
