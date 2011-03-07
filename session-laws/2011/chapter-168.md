@@ -1,0 +1,11 @@
+# 2011 Session Laws, Chapter 168
+
+(SB 62) Compensation and expenses for sanitary district board members.
+
+Compensation and expenses for sanitary district board members.
+
+Section 1. That § 34A-5-23 be amended to read as follows: 34A-5-23. Any member of the board of trustees may receive travel and subsistence expense in accordance with the rules promulgated by the State Board of Finance. In addition, per diem, not to exceed one hundred twenty dollars per day, may be paid each member for each day of actual service for attending meetings, hearings, or investigations of the sanitary district board. Travel, subsistence, and per diem shall be paid on vouchers duly verified and approved according to the rules promulgated by the Board of Finance. Each sanitary district board of trustees shall establish amounts to reimburse board members for expenses for lodging, meals, and mileage and to provide compensation for each day of actual service for traveling to, attending, and returning from meetings, hearings, or investigations of the sanitary district board. Such reimbursement and compensation shall be paid on vouchers duly verified and approved according to the rules promulgated by the Board of Finance.
+
+34A-5-23. Any member of the board of trustees may receive travel and subsistence expense in accordance with the rules promulgated by the State Board of Finance. In addition, per diem, not to exceed one hundred twenty dollars per day, may be paid each member for each day of actual service for attending meetings, hearings, or investigations of the sanitary district board. Travel, subsistence, and per diem shall be paid on vouchers duly verified and approved according to the rules promulgated by the Board of Finance. Each sanitary district board of trustees shall establish amounts to reimburse board members for expenses for lodging, meals, and mileage and to provide compensation for each day of actual service for traveling to, attending, and returning from meetings, hearings, or investigations of the sanitary district board. Such reimbursement and compensation shall be paid on vouchers duly verified and approved according to the rules promulgated by the Board of Finance.
+
+Signed March 7, 2011
