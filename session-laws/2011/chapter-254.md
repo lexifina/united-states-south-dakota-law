@@ -1,0 +1,27 @@
+# 2011 Session Laws, Chapter 254
+
+SCR 11-11 SUPREME COURT RULES AND ORDERS
+
+SUPREME COURT RULES AND ORDERS
+
+IN THE SUPREME COURT
+
+OF THE
+
+STATE OF SOUTH DAKOTA
+
+* * * * IN THE MATTER OF THE AMENDMENT OF SDCL 16-18-2.6 RULE 11-11 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - A hearing was held on February 16, 2011, at Pierre, South Dakota, relating to the amendment of SDCL 16-18-2.6, and the Court having considered the proposed amendment and being fully advised in the premises, now, therefore, it is ORDERED that SDCL 16-18-2.6 be and it is hereby amended to read in its entirety as follows: 16-18-2.6. Preparation of pleadings, briefs and other documents by legal intern or extern .In addition to the activities authorized under §§ 16-18-2.4 and 16-18-2.5, except as may be limited by the certificate of the dean, a legal intern or extern may engage in other activities, under the general supervision of a supervising lawyer, but outside the personal presence of that lawyer, including but not limited to preparation of pleadings, abstracts, and other documents in any matter; but any item requiring signature under rule or statute must be signed by a lawyer authorized to practice law in this state. IT IS FURTHER ORDERED that this rule shall become effective July 1, 2011. DATED at Pierre, South Dakota, this 2nd day of March, 2011.
+
+* * * *
+
+IN THE MATTER OF THE AMENDMENT OF SDCL 16-18-2.6 RULE 11-11 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - A hearing was held on February 16, 2011, at Pierre, South Dakota, relating to the amendment of SDCL 16-18-2.6, and the Court having considered the proposed amendment and being fully advised in the premises, now, therefore, it is ORDERED that SDCL 16-18-2.6 be and it is hereby amended to read in its entirety as follows: 16-18-2.6. Preparation of pleadings, briefs and other documents by legal intern or extern .In addition to the activities authorized under §§ 16-18-2.4 and 16-18-2.5, except as may be limited by the certificate of the dean, a legal intern or extern may engage in other activities, under the general supervision of a supervising lawyer, but outside the personal presence of that lawyer, including but not limited to preparation of pleadings, abstracts, and other documents in any matter; but any item requiring signature under rule or statute must be signed by a lawyer authorized to practice law in this state. IT IS FURTHER ORDERED that this rule shall become effective July 1, 2011. DATED at Pierre, South Dakota, this 2nd day of March, 2011.
+
+A hearing was held on February 16, 2011, at Pierre, South Dakota, relating to the amendment of SDCL 16-18-2.6, and the Court having considered the proposed amendment and being fully advised in the premises, now, therefore, it is ORDERED that SDCL 16-18-2.6 be and it is hereby amended to read in its entirety as follows: 16-18-2.6. Preparation of pleadings, briefs and other documents by legal intern or extern .In addition to the activities authorized under §§ 16-18-2.4 and 16-18-2.5, except as may be limited by the certificate of the dean, a legal intern or extern may engage in other activities, under the general supervision of a supervising lawyer, but outside the personal presence of that lawyer, including but not limited to preparation of pleadings, abstracts, and other documents in any matter; but any item requiring signature under rule or statute must be signed by a lawyer authorized to practice law in this state. IT IS FURTHER ORDERED that this rule shall become effective July 1, 2011. DATED at Pierre, South Dakota, this 2nd day of March, 2011.
+
+ORDERED that SDCL 16-18-2.6 be and it is hereby amended to read in its entirety as follows: 16-18-2.6. Preparation of pleadings, briefs and other documents by legal intern or extern .In addition to the activities authorized under §§ 16-18-2.4 and 16-18-2.5, except as may be limited by the certificate of the dean, a legal intern or extern may engage in other activities, under the general supervision of a supervising lawyer, but outside the personal presence of that lawyer, including but not limited to preparation of pleadings, abstracts, and other documents in any matter; but any item requiring signature under rule or statute must be signed by a lawyer authorized to practice law in this state. IT IS FURTHER ORDERED that this rule shall become effective July 1, 2011. DATED at Pierre, South Dakota, this 2nd day of March, 2011.
+
+16-18-2.6. Preparation of pleadings, briefs and other documents by legal intern or extern .In addition to the activities authorized under §§ 16-18-2.4 and 16-18-2.5, except as may be limited by the certificate of the dean, a legal intern or extern may engage in other activities, under the general supervision of a supervising lawyer, but outside the personal presence of that lawyer, including but not limited to preparation of pleadings, abstracts, and other documents in any matter; but any item requiring signature under rule or statute must be signed by a lawyer authorized to practice law in this state. IT IS FURTHER ORDERED that this rule shall become effective July 1, 2011. DATED at Pierre, South Dakota, this 2nd day of March, 2011.
+
+IT IS FURTHER ORDERED that this rule shall become effective July 1, 2011. DATED at Pierre, South Dakota, this 2nd day of March, 2011.
+
+DATED at Pierre, South Dakota, this 2nd day of March, 2011.
