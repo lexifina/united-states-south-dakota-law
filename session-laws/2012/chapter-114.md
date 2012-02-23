@@ -1,0 +1,9 @@
+# 2012 Session Laws, Chapter 114
+
+(HB 1177) Exempt breastfeeding mothers or new parents from jury duty. ENTITLED, An Act to establish provisions to exempt breastfeeding mothers or new parents from jury duty. BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF SOUTH DAKOTA: Section 1. That chapter 16-13 be amended by adding thereto a NEW SECTION to read as follows: The parent of a child expected to be born during, or immediately prior to, the scheduled jury duty or a mother breastfeeding a baby younger than one year may submit a written request for an exemption from jury duty to the clerk of court within ten days of receiving the summons for jury duty. A parent who gives written notice shall be exempt from jury duty if the baby is less than six weeks old. A mother shall be exempt from jury duty if she is breastfeeding a baby younger than one year. Signed February 23, 2012 _______________
+
+Exempt breastfeeding mothers or new parents from jury duty. ENTITLED, An Act to establish provisions to exempt breastfeeding mothers or new parents from jury duty. BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF SOUTH DAKOTA: Section 1. That chapter 16-13 be amended by adding thereto a NEW SECTION to read as follows: The parent of a child expected to be born during, or immediately prior to, the scheduled jury duty or a mother breastfeeding a baby younger than one year may submit a written request for an exemption from jury duty to the clerk of court within ten days of receiving the summons for jury duty. A parent who gives written notice shall be exempt from jury duty if the baby is less than six weeks old. A mother shall be exempt from jury duty if she is breastfeeding a baby younger than one year. Signed February 23, 2012 _______________
+
+Section 1. That chapter 16-13 be amended by adding thereto a NEW SECTION to read as follows:
+
+Signed February 23, 2012
