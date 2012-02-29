@@ -1,0 +1,9 @@
+# 2012 Session Laws, Chapter 160
+
+Snowmobile license and fee revised. ENTITLED, An Act to revise the license fee for snowmobiles and to revise the period of such license. BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF SOUTH DAKOTA: Section 1. That § 32-5-9.1 be amended to read as follows: 32-5-9.1. License fees for snowmobiles, payable under § 32-5-5, shall be twenty ten dollars per snowmobile for a two-year one-year period. The fees shall be prorated monthly and the snowmobile registered in the same manner as motor vehicles pursuant to §§ 32-5-2.2 and 32-5-2.6. Payment of the snowmobile license fee shall be made prior to the operation of, or permitting the operation of, any snowmobile within this state except as specified under § 32-20A-15. Signed February 29, 2012 _______________
+
+Section 1. That § 32-5-9.1 be amended to read as follows: 32-5-9.1. License fees for snowmobiles, payable under § 32-5-5, shall be twenty ten dollars per snowmobile for a two-year one-year period. The fees shall be prorated monthly and the snowmobile registered in the same manner as motor vehicles pursuant to §§ 32-5-2.2 and 32-5-2.6. Payment of the snowmobile license fee shall be made prior to the operation of, or permitting the operation of, any snowmobile within this state except as specified under § 32-20A-15.
+
+32-5-9.1. License fees for snowmobiles, payable under § 32-5-5, shall be twenty ten dollars per snowmobile for a two-year one-year period. The fees shall be prorated monthly and the snowmobile registered in the same manner as motor vehicles pursuant to §§ 32-5-2.2 and 32-5-2.6. Payment of the snowmobile license fee shall be made prior to the operation of, or permitting the operation of, any snowmobile within this state except as specified under § 32-20A-15.
+
+Signed February 29, 2012
