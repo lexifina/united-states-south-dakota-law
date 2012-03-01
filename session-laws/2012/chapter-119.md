@@ -1,0 +1,11 @@
+# 2012 Session Laws, Chapter 119
+
+(HB 1039) Impaired driving violation enhanced penalty requirements changed. ENTITLED, An Act to exempt certain impaired driving violations from the statutory limitation on enhanced penalties for second, third, or subsequent violations. BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF SOUTH DAKOTA: Section 1. That § 22-6-5.2 be amended to read as follows: 22-6-5.2. No enhanced penalty may be imposed for any second, third, or subsequent violation , except for an offense pursuant to the provisions of chapter 32-23, unless the defendant was convicted of or plead guilty or nolo contendere to the prior offense previous in time to committing the relevant second, third, or subsequent offense. Signed March 1, 2012 _______________
+
+Impaired driving violation enhanced penalty requirements changed. ENTITLED, An Act to exempt certain impaired driving violations from the statutory limitation on enhanced penalties for second, third, or subsequent violations. BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF SOUTH DAKOTA: Section 1. That § 22-6-5.2 be amended to read as follows: 22-6-5.2. No enhanced penalty may be imposed for any second, third, or subsequent violation , except for an offense pursuant to the provisions of chapter 32-23, unless the defendant was convicted of or plead guilty or nolo contendere to the prior offense previous in time to committing the relevant second, third, or subsequent offense. Signed March 1, 2012 _______________
+
+Section 1. That § 22-6-5.2 be amended to read as follows: 22-6-5.2. No enhanced penalty may be imposed for any second, third, or subsequent violation , except for an offense pursuant to the provisions of chapter 32-23, unless the defendant was convicted of or plead guilty or nolo contendere to the prior offense previous in time to committing the relevant second, third, or subsequent offense.
+
+22-6-5.2. No enhanced penalty may be imposed for any second, third, or subsequent violation , except for an offense pursuant to the provisions of chapter 32-23, unless the defendant was convicted of or plead guilty or nolo contendere to the prior offense previous in time to committing the relevant second, third, or subsequent offense.
+
+Signed March 1, 2012
