@@ -1,0 +1,9 @@
+# 2012 Session Laws, Chapter 127
+
+(SB 146) An affirmative defense of compulsion for the crime of prostitution. ENTITLED, An Act to provide for an affirmative defense of compulsion for the crime of prostitution. BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF SOUTH DAKOTA: Section 1. That chapter 22-23 be amended by adding thereto a NEW SECTION to read as follows: It is an affirmative defense to a charge of prostitution under § 22-23-1 if the defendant proves by a preponderance of the evidence that the defendant is a victim of human trafficking under chapter 22-49 or that the defendant committed the act only under compulsion by another person who, by implicit or explicit threat, created a reasonable apprehension in the mind of the defendant that if the defendant did not commit the act, the person would inflict bodily harm upon the defendant. Signed March 16, 2012 _______________
+
+An affirmative defense of compulsion for the crime of prostitution. ENTITLED, An Act to provide for an affirmative defense of compulsion for the crime of prostitution. BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF SOUTH DAKOTA: Section 1. That chapter 22-23 be amended by adding thereto a NEW SECTION to read as follows: It is an affirmative defense to a charge of prostitution under § 22-23-1 if the defendant proves by a preponderance of the evidence that the defendant is a victim of human trafficking under chapter 22-49 or that the defendant committed the act only under compulsion by another person who, by implicit or explicit threat, created a reasonable apprehension in the mind of the defendant that if the defendant did not commit the act, the person would inflict bodily harm upon the defendant. Signed March 16, 2012 _______________
+
+Section 1. That chapter 22-23 be amended by adding thereto a NEW SECTION to read as follows:
+
+Signed March 16, 2012
