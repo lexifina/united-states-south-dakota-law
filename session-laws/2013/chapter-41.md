@@ -1,0 +1,11 @@
+# 2013 Session Laws, Chapter 41
+
+(HB 1040) List of licensed boat dealers may be provided. ENTITLED, An Act to authorize the Department of Revenue to provide lists of licensed boat dealers. BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF SOUTH DAKOTA: Section 1. That § 10-1-28.2 be amended to read as follows: 10-1-28.2. All lists of taxpayers, licensees, or applicants compiled by the Department of Revenue are confidential except licensees which were licensed under the provisions of chapter 10-47B, 32-6B, 32-6C, or 32-7A , or 32-7B . It is a Class 2 misdemeanor to disclose any such list except to the extent necessary to carry out the official duties of the department. Signed February 1, 2013 _______________
+
+List of licensed boat dealers may be provided. ENTITLED, An Act to authorize the Department of Revenue to provide lists of licensed boat dealers. BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF SOUTH DAKOTA: Section 1. That § 10-1-28.2 be amended to read as follows: 10-1-28.2. All lists of taxpayers, licensees, or applicants compiled by the Department of Revenue are confidential except licensees which were licensed under the provisions of chapter 10-47B, 32-6B, 32-6C, or 32-7A , or 32-7B . It is a Class 2 misdemeanor to disclose any such list except to the extent necessary to carry out the official duties of the department. Signed February 1, 2013 _______________
+
+Section 1. That § 10-1-28.2 be amended to read as follows: 10-1-28.2. All lists of taxpayers, licensees, or applicants compiled by the Department of Revenue are confidential except licensees which were licensed under the provisions of chapter 10-47B, 32-6B, 32-6C, or 32-7A , or 32-7B . It is a Class 2 misdemeanor to disclose any such list except to the extent necessary to carry out the official duties of the department.
+
+10-1-28.2. All lists of taxpayers, licensees, or applicants compiled by the Department of Revenue are confidential except licensees which were licensed under the provisions of chapter 10-47B, 32-6B, 32-6C, or 32-7A , or 32-7B . It is a Class 2 misdemeanor to disclose any such list except to the extent necessary to carry out the official duties of the department.
+
+Signed February 1, 2013
