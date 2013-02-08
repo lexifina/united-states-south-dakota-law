@@ -1,0 +1,11 @@
+# 2013 Session Laws, Chapter 240
+
+(HB 1053) Lending limit for state chartered banks changed. ENTITLED, An Act to revise the lending limit for state chartered banks. BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF SOUTH DAKOTA: Section 1. That chapter 51A-12 be amended by adding thereto a NEW SECTION to read as follows: For the purpose of calculating loan or credit limitations pursuant to § 51A-12-2, a loan includes any credit exposure to a borrower arising from a derivative transaction, repurchase agreement, reverse repurchase agreement, securities lending transaction, or securities borrowing transaction between a bank and that borrower. Section 2. That chapter 51A-12 be amended by adding thereto a NEW SECTION to read as follows: For purposes of section 1 of this Act, a derivative transaction is any transaction that is a contract, agreement, swap, warrant, note, or option that is based in whole, or in part, on the value of any interest in, or any quantitative measure or the occurrence of any event relating to interest rates. Signed February 8, 2013 _______________
+
+Lending limit for state chartered banks changed. ENTITLED, An Act to revise the lending limit for state chartered banks. BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF SOUTH DAKOTA: Section 1. That chapter 51A-12 be amended by adding thereto a NEW SECTION to read as follows: For the purpose of calculating loan or credit limitations pursuant to § 51A-12-2, a loan includes any credit exposure to a borrower arising from a derivative transaction, repurchase agreement, reverse repurchase agreement, securities lending transaction, or securities borrowing transaction between a bank and that borrower. Section 2. That chapter 51A-12 be amended by adding thereto a NEW SECTION to read as follows: For purposes of section 1 of this Act, a derivative transaction is any transaction that is a contract, agreement, swap, warrant, note, or option that is based in whole, or in part, on the value of any interest in, or any quantitative measure or the occurrence of any event relating to interest rates. Signed February 8, 2013 _______________
+
+Section 1. That chapter 51A-12 be amended by adding thereto a NEW SECTION to read as follows:
+
+Section 2. That chapter 51A-12 be amended by adding thereto a NEW SECTION to read as follows:
+
+Signed February 8, 2013
