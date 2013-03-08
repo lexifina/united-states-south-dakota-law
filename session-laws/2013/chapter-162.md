@@ -1,0 +1,11 @@
+# 2013 Session Laws, Chapter 162
+
+(HB 1194) Extend fireworks period through weekend after July 4. ENTITLED, An Act to revise the period during which fireworks may be discharged. BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF SOUTH DAKOTA: Section 1. That § 34-37-16.1 be amended to read as follows: 34-37-16.1. Except as otherwise provided in this chapter, it is unlawful for a person to discharge fireworks in this state except during the period beginning June twenty-seventh and extending through July fifth the end of the first Sunday after July fourth and during the period beginning December twenty-eighth and extending through January first. A violation of this section is a Class 2 misdemeanor. Signed March 8, 2013 _______________
+
+Extend fireworks period through weekend after July 4. ENTITLED, An Act to revise the period during which fireworks may be discharged. BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF SOUTH DAKOTA: Section 1. That § 34-37-16.1 be amended to read as follows: 34-37-16.1. Except as otherwise provided in this chapter, it is unlawful for a person to discharge fireworks in this state except during the period beginning June twenty-seventh and extending through July fifth the end of the first Sunday after July fourth and during the period beginning December twenty-eighth and extending through January first. A violation of this section is a Class 2 misdemeanor. Signed March 8, 2013 _______________
+
+Section 1. That § 34-37-16.1 be amended to read as follows: 34-37-16.1. Except as otherwise provided in this chapter, it is unlawful for a person to discharge fireworks in this state except during the period beginning June twenty-seventh and extending through July fifth the end of the first Sunday after July fourth and during the period beginning December twenty-eighth and extending through January first. A violation of this section is a Class 2 misdemeanor.
+
+34-37-16.1. Except as otherwise provided in this chapter, it is unlawful for a person to discharge fireworks in this state except during the period beginning June twenty-seventh and extending through July fifth the end of the first Sunday after July fourth and during the period beginning December twenty-eighth and extending through January first. A violation of this section is a Class 2 misdemeanor.
+
+Signed March 8, 2013
