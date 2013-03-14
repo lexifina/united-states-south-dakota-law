@@ -1,0 +1,11 @@
+# 2013 Session Laws, Chapter 111
+
+(SB 166) Concealed weapon permit term increased. ENTITLED, An Act to revise the number of years that permits to carry a concealed weapon are valid. BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF SOUTH DAKOTA: Section 1. That § 23-7-8.2 be amended to read as follows: 23-7-8.2. The permit to carry a concealed pistol is valid for a period of four five years from the date of issuance. The fee for issuing the permit is ten dollars. The local authority shall collect the fee. Seven dollars of the fee shall be remitted to the secretary of state and three dollars shall be deposited in the general fund of the county or municipality issuing the permit. Signed March 14, 2013 _______________
+
+Concealed weapon permit term increased. ENTITLED, An Act to revise the number of years that permits to carry a concealed weapon are valid. BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF SOUTH DAKOTA: Section 1. That § 23-7-8.2 be amended to read as follows: 23-7-8.2. The permit to carry a concealed pistol is valid for a period of four five years from the date of issuance. The fee for issuing the permit is ten dollars. The local authority shall collect the fee. Seven dollars of the fee shall be remitted to the secretary of state and three dollars shall be deposited in the general fund of the county or municipality issuing the permit. Signed March 14, 2013 _______________
+
+Section 1. That § 23-7-8.2 be amended to read as follows: 23-7-8.2. The permit to carry a concealed pistol is valid for a period of four five years from the date of issuance. The fee for issuing the permit is ten dollars. The local authority shall collect the fee. Seven dollars of the fee shall be remitted to the secretary of state and three dollars shall be deposited in the general fund of the county or municipality issuing the permit.
+
+23-7-8.2. The permit to carry a concealed pistol is valid for a period of four five years from the date of issuance. The fee for issuing the permit is ten dollars. The local authority shall collect the fee. Seven dollars of the fee shall be remitted to the secretary of state and three dollars shall be deposited in the general fund of the county or municipality issuing the permit.
+
+Signed March 14, 2013
