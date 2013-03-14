@@ -1,0 +1,13 @@
+# 2013 Session Laws, Chapter 10
+
+(SB 185) Rules Review Committee authority clarified. ENTITLED, An Act to clarify the authority of the interim rules review committee. BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF SOUTH DAKOTA: Section 1. That chapter 1-26 be amended by adding thereto a NEW SECTION to read as follows: The interim rules review committee may: (1) Declare that the rule-making process is complete to the satisfaction of the committee; (2) Revert the rule to an earlier step in the rule adoption procedure pursuant to § 1-26-4.7 to consider an amendment to the proposed rule; or (3) Move to suspend the proposed rule pursuant to § 1-26-38. Section 2. That chapter 1-26 be amended by adding thereto a NEW SECTION to read as follows: If the interim rules review committee reverts a rule to consider amendments to the proposed rule, the agency may make the amendment and resubmit the rule as amended at the next meeting of the interim rules review committee. An agency is not required to hold a hearing on an amendment made under this section. If the agency makes the amendment, the amended rule shall be published in the next register. Signed March 14, 2013 _______________
+
+Rules Review Committee authority clarified. ENTITLED, An Act to clarify the authority of the interim rules review committee. BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF SOUTH DAKOTA: Section 1. That chapter 1-26 be amended by adding thereto a NEW SECTION to read as follows: The interim rules review committee may: (1) Declare that the rule-making process is complete to the satisfaction of the committee; (2) Revert the rule to an earlier step in the rule adoption procedure pursuant to § 1-26-4.7 to consider an amendment to the proposed rule; or (3) Move to suspend the proposed rule pursuant to § 1-26-38. Section 2. That chapter 1-26 be amended by adding thereto a NEW SECTION to read as follows: If the interim rules review committee reverts a rule to consider amendments to the proposed rule, the agency may make the amendment and resubmit the rule as amended at the next meeting of the interim rules review committee. An agency is not required to hold a hearing on an amendment made under this section. If the agency makes the amendment, the amended rule shall be published in the next register. Signed March 14, 2013 _______________
+
+Section 1. That chapter 1-26 be amended by adding thereto a NEW SECTION to read as follows:
+
+(1) Declare that the rule-making process is complete to the satisfaction of the committee;
+
+(2) Revert the rule to an earlier step in the rule adoption procedure pursuant to § 1-26-4.7 to consider an amendment to the proposed rule; or
+
+Signed March 14, 2013
