@@ -1,0 +1,11 @@
+# 2014 Session Laws, Chapter 159
+
+(HB 1027) Watertown National Guard armory, ownership transferred.
+
+Watertown National Guard armory, ownership transferred.
+
+Section 1. The Department of the Military hereby donates the state's interest in the National Guard armory located in Watertown to the city of Watertown subject to the city's acceptance of the property as the property exists on the date of acceptance. Section 2. The Governor shall execute a quit claim deed which shall be attested by the commissioner of the Office of School and Public lands, to transfer all of the state's right, title and interest in the real estate and improvements commonly known as the Watertown National Guard armory, located on the west 11 feet of Lots 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44 and 45; West 17 feet of Lot 26; all of Lots 27, 28, 29, 30, 31, 32, 33, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58 and 59; the east 8 feet of Lot 60 and the East 58 feet of Lots 72, 73, 74, 75, 76, 77, 78, 79, 80, 81 and 82 of Way's Fourth Lake Drive Addition to Watertown, Codington County, South Dakota, together with all of the grantor's right, title and interest in and to all vacated streets and alleys adjacent thereto, to the city of Watertown subject to any applicable statutory and constitutional reservations.
+
+Section 2. The Governor shall execute a quit claim deed which shall be attested by the commissioner of the Office of School and Public lands, to transfer all of the state's right, title and interest in the real estate and improvements commonly known as the Watertown National Guard armory, located on the west 11 feet of Lots 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44 and 45; West 17 feet of Lot 26; all of Lots 27, 28, 29, 30, 31, 32, 33, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58 and 59; the east 8 feet of Lot 60 and the East 58 feet of Lots 72, 73, 74, 75, 76, 77, 78, 79, 80, 81 and 82 of Way's Fourth Lake Drive Addition to Watertown, Codington County, South Dakota, together with all of the grantor's right, title and interest in and to all vacated streets and alleys adjacent thereto, to the city of Watertown subject to any applicable statutory and constitutional reservations.
+
+Signed February 10, 2014
