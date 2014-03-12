@@ -1,0 +1,13 @@
+# 2014 Session Laws, Chapter 18
+
+(SB 41) Correctional staff defined for the state's retirement system.
+
+Correctional staff defined for the state's retirement system.
+
+Section 1. That subdivision (53) of § 3-12-47 be amended to read as follows: (53) "Penitentiary correctional staff," the warden, deputy warden, guards, correctional supervisors, correctional officers and their immediate supervisors of the South Dakota state penitentiary and any other classification of penitentiary employees approved by the board of trustees and any other correctional staff holding a security position as determined by the Department of Corrections and approved by the Bureau of Human Resources and the Bureau of Finance and Management . For purposes of administration of this chapter final determination of penitentiary correctional staff as Class B members shall be made by the board of trustees based on the recommendation of the Department of Corrections, Bureau of Human Resources, and the Bureau of Finance and Management ; Section 2. That ARSD 62:01:02:03 be repealed. Signed March 12, 2014 _______________
+
+(53) "Penitentiary correctional staff," the warden, deputy warden, guards, correctional supervisors, correctional officers and their immediate supervisors of the South Dakota state penitentiary and any other classification of penitentiary employees approved by the board of trustees and any other correctional staff holding a security position as determined by the Department of Corrections and approved by the Bureau of Human Resources and the Bureau of Finance and Management . For purposes of administration of this chapter final determination of penitentiary correctional staff as Class B members shall be made by the board of trustees based on the recommendation of the Department of Corrections, Bureau of Human Resources, and the Bureau of Finance and Management ; Section 2. That ARSD 62:01:02:03 be repealed. Signed March 12, 2014 _______________
+
+(53) "Penitentiary correctional staff," the warden, deputy warden, guards, correctional supervisors, correctional officers and their immediate supervisors of the South Dakota state penitentiary and any other classification of penitentiary employees approved by the board of trustees and any other correctional staff holding a security position as determined by the Department of Corrections and approved by the Bureau of Human Resources and the Bureau of Finance and Management . For purposes of administration of this chapter final determination of penitentiary correctional staff as Class B members shall be made by the board of trustees based on the recommendation of the Department of Corrections, Bureau of Human Resources, and the Bureau of Finance and Management ;
+
+Signed March 12, 2014
