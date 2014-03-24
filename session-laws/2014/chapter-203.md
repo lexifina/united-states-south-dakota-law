@@ -1,0 +1,17 @@
+# 2014 Session Laws, Chapter 203
+
+(HB 1118) Discharging firearms in safety zones clarified.
+
+Discharging firearms in safety zones clarified.
+
+Section 1. That § 41-9-1.1 be amended to read as follows: 41-9-1.1. Except for controlled access facilities as defined in § 31-8-1, interstate highways, unimproved section lines not commonly used as public rights-of-way, and highways within parks or recreation areas or within or adjoining public shooting areas or game refuges posted for restriction of an applicable use as hereinafter set forth by the Department of Game, Fish and Parks, § 41-9-1 does not apply to fishing, trapping, or hunting on highways or other public rights-of-way within this state that meet the requirements of § 41-9-1.3. For purposes of this section, hunting on highways or other public rights-of-way includes:
+
+41-9-1.1. Except for controlled access facilities as defined in § 31-8-1, interstate highways, unimproved section lines not commonly used as public rights-of-way, and highways within parks or recreation areas or within or adjoining public shooting areas or game refuges posted for restriction of an applicable use as hereinafter set forth by the Department of Game, Fish and Parks, § 41-9-1 does not apply to fishing, trapping, or hunting on highways or other public rights-of-way within this state that meet the requirements of § 41-9-1.3. For purposes of this section, hunting on highways or other public rights-of-way includes:
+
+(1) The shooting at or taking by legal methods of small game, except mourning dove, that are located within the boundaries of the highway or public right-of-way;
+
+(2) The shooting at or taking by legal methods of small game, except mourning dove, that are in flight over private land if the small game has either originated from or has taken flight from the highway or public right-of-way or if the small game is in the process of flying over the highway or public right-of-way.
+
+No person, except the adjoining landowner or any person receiving written permission from the adjoining landowner, may use such highways or rights-of-way for the purposes of discharging any firearm or for the purposes of hunting defined in this title within a six hundred sixty-foot safety zone surrounding an occupied dwelling, a church, schoolhouse, or livestock. Neither the person discharging a firearm at small game nor the small game being shot at may be within the safety zone. No person, except the adjoining landowner or any person receiving written permission from the adjoining landowner, may use such highways or rights-of-way for the purpose of trapping within six hundred sixty feet of an occupied dwelling, church, or schoolhouse. A violation of this section is a Class 2 misdemeanor. If any person is convicted of knowingly discharging a firearm within six hundred sixty feet of any occupied dwelling, church, or schoolhouse for which such distance has been clearly and accurately marked and posted, the court shall, in addition to any other penalty, revoke the person's hunting privileges for a period of one year from the date of conviction. The sentencing court may order the revocation of hunting privileges authorized by this section to be served consecutively with any other revocation of the person's hunting privileges imposed for a violation for which the person is convicted and for which revocation of the privileges is authorized under this title.
+
+Signed March 24, 2014
