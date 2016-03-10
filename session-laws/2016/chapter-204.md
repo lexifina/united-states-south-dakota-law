@@ -1,0 +1,17 @@
+# 2016 Session Laws, Chapter 204
+
+(HB 1080) Appropriation to fund a design study for the State Animal Disease Research and Diagnostic Laboratory.
+
+Appropriation to fund a design study for the State Animal Disease Research and Diagnostic Laboratory.
+
+Section 1. There is hereby appropriated the sum of one million five hundred seventy-five thousand dollars ($1,575,000), or so much thereof as may be necessary, in other fund expenditure authority to the Bureau of Administration to be used for a design study for a potential expansion and upgrade to the State Animal Disease Research and Diagnostic Laboratory. Section 2. Notwithstanding the provisions of § 40-15-38, the state treasurer shall transfer from the livestock disease emergency fund the sum of one million five hundred seventy-five thousand dollars to the Bureau of Administration. Section 3. The commissioner of the Bureau of Administration shall approve vouchers and the state auditor shall draw warrants to pay expenditures authorized by this Act. Section 4. Any amounts appropriated in this Act not lawfully expended or obligated shall revert in accordance with the procedures prescribed in chapter 4-8. Section 5. Whereas, this Act is necessary for the support of the state government and its existing public institutions, an emergency is hereby declared to exist, and this Act shall be in full force and effect from and after its passage and approval.
+
+Section 2. Notwithstanding the provisions of § 40-15-38, the state treasurer shall transfer from the livestock disease emergency fund the sum of one million five hundred seventy-five thousand dollars to the Bureau of Administration. Section 3. The commissioner of the Bureau of Administration shall approve vouchers and the state auditor shall draw warrants to pay expenditures authorized by this Act. Section 4. Any amounts appropriated in this Act not lawfully expended or obligated shall revert in accordance with the procedures prescribed in chapter 4-8. Section 5. Whereas, this Act is necessary for the support of the state government and its existing public institutions, an emergency is hereby declared to exist, and this Act shall be in full force and effect from and after its passage and approval.
+
+Section 3. The commissioner of the Bureau of Administration shall approve vouchers and the state auditor shall draw warrants to pay expenditures authorized by this Act. Section 4. Any amounts appropriated in this Act not lawfully expended or obligated shall revert in accordance with the procedures prescribed in chapter 4-8. Section 5. Whereas, this Act is necessary for the support of the state government and its existing public institutions, an emergency is hereby declared to exist, and this Act shall be in full force and effect from and after its passage and approval.
+
+Section 4. Any amounts appropriated in this Act not lawfully expended or obligated shall revert in accordance with the procedures prescribed in chapter 4-8. Section 5. Whereas, this Act is necessary for the support of the state government and its existing public institutions, an emergency is hereby declared to exist, and this Act shall be in full force and effect from and after its passage and approval.
+
+Section 5. Whereas, this Act is necessary for the support of the state government and its existing public institutions, an emergency is hereby declared to exist, and this Act shall be in full force and effect from and after its passage and approval.
+
+Signed March 10, 2016
