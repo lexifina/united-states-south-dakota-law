@@ -1,0 +1,11 @@
+# 2016 Session Laws, Chapter 99
+
+(HB 1061) Tuition benefit to teachers who enroll in courses not subsidized by the general fund.
+
+Tuition benefit to teachers who enroll in courses not subsidized by the general fund.
+
+Section 1. That § 13-55-24 be amended to read as follows: 13-55-24. Any elementary or secondary teacher or vocational instructor who is required to take college courses as a condition of employment or to maintain a certificate to teach may, upon compliance with § 13-55-27 and all of the requirements for admission, attend and pursue any undergraduate or graduate course in any state educational institution under the control and management of the Board of Regents upon the payment of fifty percent of tuition and one hundred percent of required fees. If the teacher enrolls in a distance education course under the control and management of the Board of Regents or other course under the control and management of the Board of Regents that is not subsidized by the general fund, the teacher is entitled to a benefit of fifty percent of the tuition to be paid to the institution by the Board of Regents based on the in-state resident tuition rate. The Board of Regents shall maintain an annual record of the number of participants and the tuition dollar value of such participation.
+
+13-55-24. Any elementary or secondary teacher or vocational instructor who is required to take college courses as a condition of employment or to maintain a certificate to teach may, upon compliance with § 13-55-27 and all of the requirements for admission, attend and pursue any undergraduate or graduate course in any state educational institution under the control and management of the Board of Regents upon the payment of fifty percent of tuition and one hundred percent of required fees. If the teacher enrolls in a distance education course under the control and management of the Board of Regents or other course under the control and management of the Board of Regents that is not subsidized by the general fund, the teacher is entitled to a benefit of fifty percent of the tuition to be paid to the institution by the Board of Regents based on the in-state resident tuition rate. The Board of Regents shall maintain an annual record of the number of participants and the tuition dollar value of such participation.
+
+Signed March 15, 2016
