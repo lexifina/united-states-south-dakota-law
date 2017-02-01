@@ -1,0 +1,11 @@
+# 2017 Session Laws, Chapter 110
+
+(SB 16) Penitentiary inmate, violation for an escape.
+
+Penitentiary inmate, violation for an escape.
+
+Section 1. That § 24-2-27 be amended to read: 24-2-27. The Department of Corrections may establish and maintain facilities, programs, or services outside the precincts of the penitentiary proper and contract with other governmental entities for the care and maintenance of inmates committed to the penitentiary. However, the court may not order that an inmate be housed in any particular facility nor may the court order that an inmate be placed in a specific program or receive specific services. No inmate has any implied right or expectation to be housed in any particular facility, participate in any specific program, or receive any specific service , and each . Each inmate is subject to transfer from any one facility, program, or service at the discretion of the warden of the penitentiary. Any escape from the penitentiary or from a facility, program, or service maintained outside the penitentiary is a violation of § 22-11A-2 or 22-11A-2.1 . Venue for a prosecution for an escape from any facility is the county where the acts constituting the escape take place.
+
+24-2-27. The Department of Corrections may establish and maintain facilities, programs, or services outside the precincts of the penitentiary proper and contract with other governmental entities for the care and maintenance of inmates committed to the penitentiary. However, the court may not order that an inmate be housed in any particular facility nor may the court order that an inmate be placed in a specific program or receive specific services. No inmate has any implied right or expectation to be housed in any particular facility, participate in any specific program, or receive any specific service , and each . Each inmate is subject to transfer from any one facility, program, or service at the discretion of the warden of the penitentiary. Any escape from the penitentiary or from a facility, program, or service maintained outside the penitentiary is a violation of § 22-11A-2 or 22-11A-2.1 . Venue for a prosecution for an escape from any facility is the county where the acts constituting the escape take place.
+
+Signed February 1, 2017
