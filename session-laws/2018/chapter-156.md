@@ -1,0 +1,11 @@
+# 2018 Session Laws, Chapter 156
+
+(SB 140) Objection to a custody or visitation order.
+
+Objection to a custody or visitation order.
+
+Section 1. That § 25-4A-13 be amended to read: 25-4A-13. If either party objects to the initial custody arrangement in § 25-4A-11 or the standard guidelines, the court shall order a hearing which shall be held not later than thirty days after the date of the objection. In making an order for temporary custody, the order for custody shall reflect the degree of each parent's demonstrated participation in the child's life. The court shall issue its a temporary custody and visitation order after considering the best interests of the child consistent with the provisions of § 25-4-45. If the order for temporary custody results in less than a substantially equal parenting time, the court shall construct a parenting time schedule that maximizes the time each parent has with the child consistent with each parent's demonstrated participation in the child's life and is consistent with ensuring the child's welfare. Each temporary custody order shall include specific findings of fact and conclusions of law, except if the court confirms the agreement of the parties.
+
+25-4A-13. If either party objects to the initial custody arrangement in § 25-4A-11 or the standard guidelines, the court shall order a hearing which shall be held not later than thirty days after the date of the objection. In making an order for temporary custody, the order for custody shall reflect the degree of each parent's demonstrated participation in the child's life. The court shall issue its a temporary custody and visitation order after considering the best interests of the child consistent with the provisions of § 25-4-45. If the order for temporary custody results in less than a substantially equal parenting time, the court shall construct a parenting time schedule that maximizes the time each parent has with the child consistent with each parent's demonstrated participation in the child's life and is consistent with ensuring the child's welfare. Each temporary custody order shall include specific findings of fact and conclusions of law, except if the court confirms the agreement of the parties.
+
+Signed March 9, 2018
