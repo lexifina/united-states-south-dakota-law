@@ -1,0 +1,15 @@
+# 2018 Session Laws, Chapter 149
+
+(SB 155) Liability for the cost of jail confinement.
+
+Liability for the cost of jail confinement.
+
+Section 1. That § 24-11-45 be amended to read: 24-11-45. A prisoner confined to any jail while serving a sentence is liable for the cost of the prisoner's confinement including room and board charges; medical, dental, optometric, and psychiatric services charges; vocational education training; and chemical dependency treatment charges ; and transportation costs as set forth in subdivision 7-12-18(4), where transporting the prisoner is required . If, after considering the prisoner's net income, net worth, number of dependents, and any existing obligations, the judge who sentenced the prisoner to jail determines that the prisoner is unable to pay the full amount at one time , the judge may waive all or part of the allow the prisoner to set up a deferred payment plan for payment for the costs of the inmate's confinement or waive all or part of the payment if the prisoner demonstrates an inability to pay . Section 2. That § 24-11-45.1 be amended to read: 24-11-45.1. Whenever If any county pays for the costs of confining a prisoner serving a sentence in a county jail, the county shall have a lien pursuant to chapter 28-14 , unless all or part of such costs or charges are waived pursuant to § 24-11-45 .
+
+24-11-45. A prisoner confined to any jail while serving a sentence is liable for the cost of the prisoner's confinement including room and board charges; medical, dental, optometric, and psychiatric services charges; vocational education training; and chemical dependency treatment charges ; and transportation costs as set forth in subdivision 7-12-18(4), where transporting the prisoner is required . If, after considering the prisoner's net income, net worth, number of dependents, and any existing obligations, the judge who sentenced the prisoner to jail determines that the prisoner is unable to pay the full amount at one time , the judge may waive all or part of the allow the prisoner to set up a deferred payment plan for payment for the costs of the inmate's confinement or waive all or part of the payment if the prisoner demonstrates an inability to pay . Section 2. That § 24-11-45.1 be amended to read: 24-11-45.1. Whenever If any county pays for the costs of confining a prisoner serving a sentence in a county jail, the county shall have a lien pursuant to chapter 28-14 , unless all or part of such costs or charges are waived pursuant to § 24-11-45 .
+
+Section 2. That § 24-11-45.1 be amended to read: 24-11-45.1. Whenever If any county pays for the costs of confining a prisoner serving a sentence in a county jail, the county shall have a lien pursuant to chapter 28-14 , unless all or part of such costs or charges are waived pursuant to § 24-11-45 .
+
+24-11-45.1. Whenever If any county pays for the costs of confining a prisoner serving a sentence in a county jail, the county shall have a lien pursuant to chapter 28-14 , unless all or part of such costs or charges are waived pursuant to § 24-11-45 .
+
+Signed March 22, 2018
