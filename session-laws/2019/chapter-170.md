@@ -1,0 +1,43 @@
+# 2019 Session Laws, Chapter 170
+
+(HB 1057) The definition of attest revised for the purposes of public accountancy.
+
+The definition of attest revised for the purposes of public accountancy.
+
+Section 1. That § 36-20B-2 be amended to read: 36-20B-2. For the purposes of this chapter, attest means providing the following financial statement services:
+
+36-20B-2. For the purposes of this chapter, attest means providing the following financial statement services:
+
+(1) Any audit or other engagement to be performed in accordance with the Statements on Auditing Standards (SAS);
+
+(2) Any review of a financial statement to be performed in accordance with the Statements on Standards for Accounting and Review Services (SSARS);
+
+(3) Any examination of prospective financial information to be performed in accordance with the Statements on Standards for Attestation Engagements (SSAE);
+
+(4) Any engagement to be performed in accordance with the Auditing Standards of the Public Company Auditing Oversight Board (PCAOB); and
+
+(5) The issuance of any report prescribed by the Statements on Auditing Standards (SAS), the Statements on Standards for Accounting and Review Services (SSARS), or the Statements on Standards for Attestation Engagements (SSAE) on any services to which those statements on standards apply, indicating that the service was performed in accordance with standards established by the American Institute of Certified Public Accountants (AICPA) Any examination, review, or agreed upon procedures engagement to be performed in accordance with SSAE, other than an examination described in subdivision (3) .
+
+Section 2. That § 36-20B-3 be amended to read: 36-20B-3. For the purposes of this chapter, the term, report, if used with reference to financial statements any attest or compilation service , means an opinion, report, or other form of language that states or implies assurance as to the reliability of any the attested information or compiled financial statements or assertion. It also includes or is accompanied by any statement or implication that the person or firm issuing it has special knowledge or competence in accounting or auditing and that the service reported upon was performed under standards for such services established by the American Institute of Certified Public Accountants. Such a statement or implication of special knowledge or competence may arise from use by the issuer of the report of names or titles indicating that the person or firm is an accountant or auditor, or from the language of the report itself. The term , report, includes any form of language which that disclaims an opinion when such the form of language is conventionally understood to imply any positive assurance as to the reliability of the attested information or compiled financial statements referred to or special competence on the part of the person or firm issuing such the language or both ; and it . The term includes any other form of language that is conventionally understood to imply such assurance or such special knowledge or competence or both. Section 3. That § 36-20B-33 be amended to read: 36-20B-33. An applicant for initial issuance or renewal of a permit to practice under this chapter shall comply with the following:
+
+36-20B-3. For the purposes of this chapter, the term, report, if used with reference to financial statements any attest or compilation service , means an opinion, report, or other form of language that states or implies assurance as to the reliability of any the attested information or compiled financial statements or assertion. It also includes or is accompanied by any statement or implication that the person or firm issuing it has special knowledge or competence in accounting or auditing and that the service reported upon was performed under standards for such services established by the American Institute of Certified Public Accountants. Such a statement or implication of special knowledge or competence may arise from use by the issuer of the report of names or titles indicating that the person or firm is an accountant or auditor, or from the language of the report itself. The term , report, includes any form of language which that disclaims an opinion when such the form of language is conventionally understood to imply any positive assurance as to the reliability of the attested information or compiled financial statements referred to or special competence on the part of the person or firm issuing such the language or both ; and it . The term includes any other form of language that is conventionally understood to imply such assurance or such special knowledge or competence or both. Section 3. That § 36-20B-33 be amended to read: 36-20B-33. An applicant for initial issuance or renewal of a permit to practice under this chapter shall comply with the following:
+
+statement or implication that the person or firm issuing it has special knowledge or competence in accounting or auditing and that the service reported upon was performed under standards for such services established by the American Institute of Certified Public Accountants. Such a statement or implication of special knowledge or competence may arise from use by the issuer of the report of names or titles indicating that the person or firm is an accountant or auditor, or from the language of the report itself. The term , report, includes any form of language which that disclaims an opinion when such the form of language is conventionally understood to imply any positive assurance as to the reliability of the attested information or compiled financial statements referred to or special competence on the part of the person or firm issuing such the language or both ; and it . The term includes any other form of language that is conventionally understood to imply such assurance or such special knowledge or competence or both. Section 3. That § 36-20B-33 be amended to read: 36-20B-33. An applicant for initial issuance or renewal of a permit to practice under this chapter shall comply with the following:
+
+Section 3. That § 36-20B-33 be amended to read: 36-20B-33. An applicant for initial issuance or renewal of a permit to practice under this chapter shall comply with the following:
+
+36-20B-33. An applicant for initial issuance or renewal of a permit to practice under this chapter shall comply with the following:
+
+(1) Notwithstanding any other provision of law, a majority of the owners of the firm, in terms of financial interests and voting rights, are holders of a certificate and are licensed in some state, and such the owners whose principal place of business is in this state and who perform professional services in this state hold a valid certificate issued under this chapter or the corresponding provision of prior law or are public accountants registered under this chapter. Firms may include nonlicensee owners. However, such the firms shall be controlled by the majority vote of owners who are holders of a certificate and who are licensed in some state, and such the control may not be relinquished by contract, such as through veto rights held by owners of less than a majority of the owners. The firm and its ownership shall comply with rules promulgated by the board pursuant to chapter 1-26. For firms of public accountants, at least a majority of the owners of the firm shall be holders of registrations under this chapter. An individual who has practice privileges under the provisions of § 36-20B-66 or 36-20B-67 who performs services for which a firm permit is required pursuant to § 36-20B-70 is not required to obtain a certificate from this state pursuant to § 36-20B-13;
+
+(2) Any CPA or PA firm as defined in this chapter may include nonlicensee owners if the firm designates a licensee of this state, or, in the case of a firm which that is required to obtain a permit pursuant to § 36-20B-70, a licensee of another state who meets the requirements set forth in § 36-20B-66 or 36-20B-67, who is responsible for the proper registration of the firm and identifies non-license owners to the board;
+
+(3) All nonlicensee owners are active individual participants in the CPA or PA firm or an affiliated entity;
+
+(4) The firm complies with such other requirements as the board may establish by rule promulgated pursuant to chapter 1-26;
+
+the financial statements
+
+(6) Any individual licensee or individual with practice privileges under the provisions of § 36-20B-66 or 36-20B-67 who signs or authorizes an individual to sign the accountant's report on the financial statements on behalf of the firm shall meet the experience requirement of this chapter.
+
+Signed March 1, 2019
