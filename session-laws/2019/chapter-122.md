@@ -1,0 +1,15 @@
+# 2019 Session Laws, Chapter 122
+
+(HB 1067) Adult adoption.
+
+Adult adoption.
+
+Section 1. That § 25-6-18 be amended to read: 25-6-18. An adult may adopt another adult by filing a petition requesting the adoption with the judge of the circuit court, together with an agreement in writing that the person being adopted shall be treated in all respects as a natural child of the petitioner. Written consent of the adopted person shall also be required. It shall be a further prerequisite that the person being adopted shall have lived in the home of the adoptive parent during the person's minority for a period of at least six months while the person being adopted was under twenty-one years of age , and this fact shall appear in the petition. If the person being adopted is the biological child of the adoptive parent, the prerequisite of living in the home of the adoptive parent during the person's minority is waived. Section 2. That § 25-6-19 be amended to read: 25-6-19. If Upon showing of good cause to the judge and if the documents required by § 25-6-18 are in proper form and show the proper facts, upon the filing of same the judge of the circuit court shall enter an order allowing the petition for adoption of an adult and declaring the adoption completed.
+
+25-6-18. An adult may adopt another adult by filing a petition requesting the adoption with the judge of the circuit court, together with an agreement in writing that the person being adopted shall be treated in all respects as a natural child of the petitioner. Written consent of the adopted person shall also be required. It shall be a further prerequisite that the person being adopted shall have lived in the home of the adoptive parent during the person's minority for a period of at least six months while the person being adopted was under twenty-one years of age , and this fact shall appear in the petition. If the person being adopted is the biological child of the adoptive parent, the prerequisite of living in the home of the adoptive parent during the person's minority is waived. Section 2. That § 25-6-19 be amended to read: 25-6-19. If Upon showing of good cause to the judge and if the documents required by § 25-6-18 are in proper form and show the proper facts, upon the filing of same the judge of the circuit court shall enter an order allowing the petition for adoption of an adult and declaring the adoption completed.
+
+Section 2. That § 25-6-19 be amended to read: 25-6-19. If Upon showing of good cause to the judge and if the documents required by § 25-6-18 are in proper form and show the proper facts, upon the filing of same the judge of the circuit court shall enter an order allowing the petition for adoption of an adult and declaring the adoption completed.
+
+25-6-19. If Upon showing of good cause to the judge and if the documents required by § 25-6-18 are in proper form and show the proper facts, upon the filing of same the judge of the circuit court shall enter an order allowing the petition for adoption of an adult and declaring the adoption completed.
+
+Signed March 5, 2019
