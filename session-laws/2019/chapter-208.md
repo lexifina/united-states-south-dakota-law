@@ -1,0 +1,11 @@
+# 2019 Session Laws, Chapter 208
+
+(SB 113) Applications for money lending licenses are public records.
+
+Applications for money lending licenses are public records.
+
+Section 1. That § 54-4-40 be amended to read: 54-4-40. Any person who engages in the business of lending money shall apply for a license as prescribed by this chapter. The applicant shall apply for a license under oath on forms supplied by the division. The application shall contain the name of the applicant's business, proof of surety bond, address of the business, the names and addresses of the partners, members, officers, directors, or trustees, and other information the director may consider necessary. The applicant shall pay an original license fee, as set by rules of the commission promulgated pursuant to chapter 1-26, not to exceed one thousand dollars. If the application of an existing licensee is for an additional location, the application need only include the location and identity of the location manager, plus any changes from the existing license, or such other information the director may consider necessary. Any person may be licensed and maintain a unique identifier through the nationwide mortgage licensing system and registry.
+
+54-4-40. Any person who engages in the business of lending money shall apply for a license as prescribed by this chapter. The applicant shall apply for a license under oath on forms supplied by the division. The application shall contain the name of the applicant's business, proof of surety bond, address of the business, the names and addresses of the partners, members, officers, directors, or trustees, and other information the director may consider necessary. The applicant shall pay an original license fee, as set by rules of the commission promulgated pursuant to chapter 1-26, not to exceed one thousand dollars. If the application of an existing licensee is for an additional location, the application need only include the location and identity of the location manager, plus any changes from the existing license, or such other information the director may consider necessary. Any person may be licensed and maintain a unique identifier through the nationwide mortgage licensing system and registry.
+
+Signed March 7, 2019
