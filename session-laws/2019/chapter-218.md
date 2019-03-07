@@ -1,0 +1,11 @@
+# 2019 Session Laws, Chapter 218
+
+(SB 36) Membership revised for the State Workers' Compensation Advisory Council.
+
+Membership revised for the State Workers' Compensation Advisory Council.
+
+Section 1. That § 62-2-10 be amended to read: 62-2-10. The Governor shall appoint a State Workers' Compensation Advisory Council, composed of eight nine members, four representing employees, two of whom shall be from recommendations submitted by the South Dakota Federation of Labor. No employee representative may be a member of a personnel department. Four shall represent employers. The ninth member appointed shall serve as chair. The members may not be all of the same political party. Expenses of council members shall be paid by the Department of Labor and Regulation. The length of terms is three years with no more than three expiring each year. Members shall serve until a new appointment is made by the Governor. The secretary of labor and regulation is a nonvoting member. Five of the nine voting members of the council are a quorum for meetings. The lieutenant governor shall serve as the chair and has the right to vote. Any recommendations by the advisory council shall be by majority vote of the nine voting members .
+
+62-2-10. The Governor shall appoint a State Workers' Compensation Advisory Council, composed of eight nine members, four representing employees, two of whom shall be from recommendations submitted by the South Dakota Federation of Labor. No employee representative may be a member of a personnel department. Four shall represent employers. The ninth member appointed shall serve as chair. The members may not be all of the same political party. Expenses of council members shall be paid by the Department of Labor and Regulation. The length of terms is three years with no more than three expiring each year. Members shall serve until a new appointment is made by the Governor. The secretary of labor and regulation is a nonvoting member. Five of the nine voting members of the council are a quorum for meetings. The lieutenant governor shall serve as the chair and has the right to vote. Any recommendations by the advisory council shall be by majority vote of the nine voting members .
+
+Signed March 7, 2019
