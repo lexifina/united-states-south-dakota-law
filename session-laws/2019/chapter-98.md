@@ -1,0 +1,11 @@
+# 2019 Session Laws, Chapter 98
+
+(SB 163) Jury lists.
+
+Jury lists.
+
+Section 1. That § 16-13-4.1 be amended to read: 16-13-4.1. For the purposes of this chapter, the jury selection list shall be prepared using electronic means by the state court administrator's office and shall consist of the current voter registration list obtained from the secretary of state, supplemented by the list of persons eighteen years of age and over holding a valid driver license or a state-issued nondriver identification card . The state court administrator's office shall annually merge these lists, and purge duplicate listings, to create an accurate jury selection list for preparing the master juror list in each county. The state court administrator's office may specify that the supplemental driver license list and nondriver identification card lists be compiled from a list of those drivers within the county who have renewed, updated, or applied for a driver license in the last two years or from a list of persons in the county who have renewed, updated, or applied for a state-issued nondriver identification card in the last two years . The jury selection list may not be distributed, sold, or duplicated for any other purpose.
+
+16-13-4.1. For the purposes of this chapter, the jury selection list shall be prepared using electronic means by the state court administrator's office and shall consist of the current voter registration list obtained from the secretary of state, supplemented by the list of persons eighteen years of age and over holding a valid driver license or a state-issued nondriver identification card . The state court administrator's office shall annually merge these lists, and purge duplicate listings, to create an accurate jury selection list for preparing the master juror list in each county. The state court administrator's office may specify that the supplemental driver license list and nondriver identification card lists be compiled from a list of those drivers within the county who have renewed, updated, or applied for a driver license in the last two years or from a list of persons in the county who have renewed, updated, or applied for a state-issued nondriver identification card in the last two years . The jury selection list may not be distributed, sold, or duplicated for any other purpose.
+
+Signed March 11, 2019
