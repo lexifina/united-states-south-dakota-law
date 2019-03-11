@@ -1,0 +1,11 @@
+# 2019 Session Laws, Chapter 58
+
+(HB 1081) Paraplegic or amputee veterans retain a property tax exemption each year.
+
+Paraplegic or amputee veterans retain a property tax exemption each year.
+
+Section 1. That § 10-4-24.10 be amended to read: 10-4-24.10. To the extent that a A dwelling or part thereof of a dwelling designed as provided in § 10-4-24.9 that is owned and occupied for the full calendar year in which a tax is to be levied by a paraplegic veteran, a veteran with the loss or loss of use of both lower extremities, or the unremarried widow or widower of such a veteran, the same shall be the veteran is exempt from taxation. Notwithstanding any other provision of law, if the director of equalization determines that a veteran or the veteran's unremarried widow or widower is entitled to the exemption provided in this section, the veteran or the veteran's unremarried widow or widower retains that exemption until the property ownership is transferred, the veteran or the veteran's unremarried widow or widower ceases to occupy the dwelling, or the property has a change in use. If the legal description of the property is changed, the exemption remains in place as long as the veteran or the veteran's unremarried widow or widower continues to reside in the dwelling.
+
+10-4-24.10. To the extent that a A dwelling or part thereof of a dwelling designed as provided in § 10-4-24.9 that is owned and occupied for the full calendar year in which a tax is to be levied by a paraplegic veteran, a veteran with the loss or loss of use of both lower extremities, or the unremarried widow or widower of such a veteran, the same shall be the veteran is exempt from taxation. Notwithstanding any other provision of law, if the director of equalization determines that a veteran or the veteran's unremarried widow or widower is entitled to the exemption provided in this section, the veteran or the veteran's unremarried widow or widower retains that exemption until the property ownership is transferred, the veteran or the veteran's unremarried widow or widower ceases to occupy the dwelling, or the property has a change in use. If the legal description of the property is changed, the exemption remains in place as long as the veteran or the veteran's unremarried widow or widower continues to reside in the dwelling.
+
+Signed March 11, 2019
