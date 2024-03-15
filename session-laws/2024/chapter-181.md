@@ -1,0 +1,113 @@
+# 2024 Session Laws, Chapter 181 - An Act to revise requirements for mining and mineral exploration.
+
+Chapter 181
+
+(Senate Bill 111)
+
+An Act to revise requirements for mining and mineral exploration.
+
+Be it enacted by the Legislature of the State of South Dakota:
+
+Section 1. That § 45-6-65 be AMENDED:
+
+45-6-65. An operator shall obtain a license to mine for sand, gravel, rock :
+
+(1) Sand;
+
+(2) Gravel;
+
+(3) Rock to be crushed and used in construction , pegmatite ;
+
+(4) Pegmatite minerals or for limestone, iron ;
+
+(5) Limestone; and
+
+(6) Iron ore, sand, gypsum, shale, pozzolan, or and other materials used in the process of making cement or lime.
+
+The operator shall comply with the requirements of §§ 45-6-68 , 45-6-69 , 45-6-71 , and 45-6-72 , for each site to be mined. Failure to comply with these requirements for each site mined constitutes mining without a valid license.
+
+The fee for the license is an annual fee of one hundred dollars annually, for each individual mine site authorized under the license , which shall be deposited . The department shall forward any fees collected under this section to the state treasurer for deposit in the environment and natural resources fee fund established in § 1-41-23 by the department .
+
+Section 2. That § 45-6-71 be AMENDED:
+
+45-6-71. Prior to the commencement of mining, an operator shall submit a surety to the Board of Minerals and Environment a surety department, to be held under the authority of the board.
+
+If a mining operation was licensed prior to July 1, 2024, the surety required by this section must, through June 30, 2026, be in the amount of five hundred dollars per acre of affected land . In lieu of filing a surety for each operation, the operator may post a or twenty thousand dollar surety for dollars for the statewide mining of sand, gravel, or rock to be crushed and used in construction any material listed in § 45-6-65.
+
+Beginning July 1, 2026, and continuing through June 30, 2027, the surety for a mining operation that was licensed prior to July 1, 2024, must be in the amount of one thousand five hundred dollars per acre of affected land or one hundred thousand dollars for the statewide mining of any material listed in § 45-6-65.
+
+Beginning July 1, 2027, and continuing through June 30, 2029, the surety for a mining operation that was licensed prior to July 1, 2024, must be in the amount of two thousand seven hundred and fifty dollars per acre of affected land or two hundred thousand dollars for the statewide mining of any material listed in § 45-6-65.
+
+Beginning July 1, 2029, the surety for a mining operation that was licensed prior to July 1, 2024, must be in the amount of three thousand eight hundred and fifty dollars per acre of affected land or three hundred thousand dollars for the statewide mining of any material listed in § 45-6-65.
+
+If a mining operation is licensed on or after July 1, 2024, the surety required by this section must be in the amount of three thousand eight hundred and fifty dollars per acre of affected land or three hundred thousand dollars for the statewide mining of any material listed in § 45-6-65 .
+
+If a corporate surety bond is required, the bond shall must be signed by the operator , as principal , and by a surety insurer certified under chapter 58-21 .
+
+In lieu of the required surety, the operator may deposit provide to the department, to be held under the authority of the board:
+
+(1) An irrevocable letter of credit;
+
+(2) A cash or a deposit;
+
+(3) A certificate of deposit made payable to the individual and to the board ; or government
+
+(4) Government securities with the board in an amount equal to that of the required surety .
+
+The surety shall must remain in effect until the affected land has been reclaimed, the reclamation is approved by the board , and the surety is released by the board.
+
+Section 3. That chapter 45-6 be amended with a NEW SECTION:
+
+A political subdivision may, in order to avoid the imposition of duplicate surety requirements, enter into a joint powers agreement with the board, provided the political subdivision has established requirements pertaining to reclamation after the mining of any material listed in § 45-6-65.
+
+Section 4. That § 45-6B-55 be AMENDED:
+
+45-6B-55. A The application must be accompanied by:
+
+(1) A nonrefundable fee of one hundred dollars , ; and a
+
+(2) A surety not to exceed two thousand five hundred dollars as , in an amount determined sufficient by the Board of Minerals and Environment shall determine, shall accompany the application and shall be paid by the applicant board to cover the cost of reclamation, but not exceeding thirty-eight thousand five hundred dollars .
+
+Section 5. That § 45-6B-81 be AMENDED:
+
+45-6B-81. The board may promulgate rules, pursuant to chapter 1-26 , consistent with the provisions of this chapter, to provide for :
+
+(1) The Establish the procedure for filing and departmental review of mining permit applications;
+
+(2) The Establish the procedure for amending mining permits;
+
+(3) The Establish the procedure for transfer of permits;
+
+(4) The Provide for the reclamation of mills proposed to be operated in conjunction with a mining operation;
+
+(5) The Establish the prehearing procedure for determining the type of reclamation to be performed on affected land;
+
+(6) The Establish the minimum requirements for each type of reclamation;
+
+(7) The Establish the reclamation activities required to be performed concurrent with mining activity;
+
+(8) The Establish the procedure to be followed to address reclamation before or during a temporary cessation of mining activity , pursuant to subdivision 45-6B-3(6);
+
+(9) The Establish the procedure for determining special, exceptional, critical, or unique land , in accordance with § 45-6B-33 ; and
+
+(10) The Establish the requirements for construction, operation, monitoring, and closure of uranium and other mineral mines using in situ leach processes ; and
+
+(11) Establish the procedure for posting and monitoring financial assurance .
+
+Section 6. That § 45-6C-13 be AMENDED:
+
+45-6C-13. The operator may commence the exploration operation thirty days after filing the notice of intent or upon receipt of the written restrictions provided for in §§ 45-6C-10 to 45-6C-12 , inclusive. The department may not issue written restrictions until the operator posts surety pursuant to § 45-6C-19.
+
+Section 7. That § 45-6C-19 be AMENDED:
+
+45-6C-19. The Department of Agriculture and Natural Resources department may inspect the area proposed to be explored. Based upon this inspection, the criteria established in § 45-6C-20 , and the submitted reclamation plan, the department shall set the level of the surety necessary to guarantee the costs of plugging all of the proposed test holes and reclamation of affected public and private lands.
+
+The surety operator shall be filed or deposited file or deposit the surety with the department , in a form required by the department, before the operator commences commencing the exploration operation in such form as required by the department .
+
+In lieu of filing or depositing a surety for each exploration operation, the operator may post a twenty surety in the amount of one hundred thousand dollar surety dollars for statewide exploring exploration . If a statewide surety is posted, the person posting the surety shall must otherwise comply with the provisions of this chapter for every area to be explored.
+
+Signed March 15, 2024
+
+Underscores indicate new language.
+
+Overstrikes indicate deleted language.
