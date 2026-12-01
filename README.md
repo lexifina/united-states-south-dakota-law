@@ -14,9 +14,9 @@ The statute law of South Dakota as a git repository: one file per section, commi
 | Folder | Act | Versions | History |
 | --- | --- | ---: | --- |
 | `constitution/` | Constitution of the State of South Dakota | 1 | Current text (oldest version available) |
-| `title-22-crimes/` | SDCL Title 22: Crimes | 1 | Current text (oldest version available) |
-| `chapter-47-1a-business-corporations/` | SDCL chapter 47-1A: South Dakota Business Corporation Act | 1 | Current text (oldest version available) |
-| `chapter-43-32-residential-landlord-tenant/` | SDCL chapter 43-32: Landlord and Tenant | 1 | Current text (oldest version available) |
+| `code/title-22-crimes/` | SDCL Title 22: Crimes | 1 | Current text (oldest version available) |
+| `code/chapter-47-1a-business-corporations/` | SDCL chapter 47-1A: South Dakota Business Corporation Act | 1 | Current text (oldest version available) |
+| `code/chapter-43-32-residential-landlord-tenant/` | SDCL chapter 43-32: Landlord and Tenant | 1 | Current text (oldest version available) |
 
 Nothing else of South Dakota's law is in it yet.
 
